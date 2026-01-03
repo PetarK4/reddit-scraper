@@ -1,0 +1,26 @@
+{
+  "extraction_summary": {
+    "extraction_date": "2026-01-02T23:49:29.134364Z",
+    "input_file": "data/test_real_reddit.json",
+    "output_file": "data/demo_extraction.json",
+    "total_posts_processed": 1,
+    "successful_extractions": 0,
+    "failed_extractions": 1,
+    "total_comments_extracted": 0,
+    "extraction_success_rate": "0.0%",
+    "extraction_errors": [
+      "404 Not Found: https://www.reddit.com/r/Python/comments/18l9w5n/anyone_here_using_github_copilot_vs_other_ai/"
+    ]
+  },
+  "extracted_content": [],
+  "detailed_statistics": {
+    "total_attempted": 1,
+    "successful_extractions": 0,
+    "failed_extractions": 1,
+    "posts_extracted": 0,
+    "comments_extracted": 0,
+    "extraction_errors": [
+      "404 Not Found: https://www.reddit.com/r/Python/comments/18l9w5n/anyone_here_using_github_copilot_vs_other_ai/"
+    ]
+  }
+}

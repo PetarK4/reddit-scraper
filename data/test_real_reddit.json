@@ -1,0 +1,31 @@
+{
+  "collection_info": {
+    "collected_at": "2026-01-02T23:45:19.641Z",
+    "total_posts": 2,
+    "collection_purpose": "Demo real Reddit post for content extraction testing",
+    "method": "Manual selection for testing",
+    "url_patterns": "Real Reddit post URLs"
+  },
+  "posts": [
+    {
+      "url": "https://www.reddit.com/r/Python/comments/18l9w5n/anyone_here_using_github_copilot_vs_other_ai/",
+      "title": "Anyone here using GitHub Copilot vs other AI coding assistants?",
+      "content": "Just wondering what everyone's experience has been with different AI coding assistants. I've been using GitHub Copilot but curious about alternatives.",
+      "subreddit": "Python",
+      "time_posted": "2023-12-19T10:30:00Z",
+      "type": "self",
+      "score": 45,
+      "num_comments": 23
+    },
+    {
+      "url": "https://www.reddit.com/r/vscode/comments/18m2k8z/best_vs_code_extensions_for_2024/",
+      "title": "Best VS Code extensions for 2024",
+      "content": "What are everyone's favorite VS Code extensions in 2024? Looking to update my setup.",
+      "subreddit": "vscode",
+      "time_posted": "2023-12-19T15:45:00Z",
+      "type": "self",
+      "score": 127,
+      "num_comments": 56
+    }
+  ]
+}

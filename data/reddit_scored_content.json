@@ -1,0 +1,506 @@
+{
+  "scoring_summary": {
+    "scoring_date": "2026-01-02T23:53:52.347339Z",
+    "knowledge_base_used": "c:\\Users\\Desktop\\Documents\\Kilo_knowledge_full.json",
+    "total_content_items_scored": 6,
+    "high_value_items": 2,
+    "scoring_algorithm": "Advanced multi-level relevance scoring",
+    "high_value_threshold": 70
+  },
+  "statistics": {
+    "total_scored": 6,
+    "high_value_count": 2,
+    "medium_value_count": 2,
+    "low_value_count": 1,
+    "irrelevant_count": 2,
+    "score_distribution": {
+      "100-109": 1,
+      "40-49": 1,
+      "60-69": 1,
+      "30-39": 1,
+      "10-19": 1,
+      "0-9": 1
+    },
+    "content_type_distribution": {
+      "comparison": 1,
+      "question": 3,
+      "general": 2
+    },
+    "priority_level_distribution": {
+      "direct_kilo_mentions": 1,
+      "programming_tools": 2,
+      "general_coding_assistants": 1,
+      "irrelevant": 2
+    }
+  },
+  "scored_content": [
+    {
+      "content_type": "post",
+      "original_data": {
+        "extraction_info": {
+          "extracted_at": "2026-01-02T23:53:52.347339Z",
+          "source_url": "https://reddit.com/r/Programming/comments/sample1/kilo_code_review/",
+          "clean_url": "https://reddit.com/r/Programming/comments/sample1/kilo_code_review",
+          "json_api_url": "https://old.reddit.com/r/Programming/comments/sample1/kilo_code_review.json",
+          "extraction_method": "Sample Data",
+          "success": true
+        },
+        "post": {
+          "url": "https://reddit.com/r/Programming/comments/sample1/kilo_code_review/",
+          "title": "Just tried Kilo Code - really impressed with the AI assistant features!",
+          "author": "dev_user123",
+          "subreddit": "Programming",
+          "created_utc": 1704063862,
+          "created_date": "2024-01-01T00:00:00.000000Z",
+          "score": 89,
+          "upvote_ratio": 0.92,
+          "num_comments": 34,
+          "post_hint": "",
+          "is_self": true,
+          "is_video": false,
+          "is_gallery": false,
+          "link_flair_text": "Discussion",
+          "over_18": false,
+          "spoiler": false,
+          "locked": false,
+          "stickied": false,
+          "archived": false,
+          "content": "Kilo Code has completely changed my coding workflow. The AI pair programming features are incredible - it understands context better than any other assistant I've used. The VS Code integration is seamless and the Orchestrator mode helps me break down complex tasks perfectly.",
+          "content_type": "self_post"
+        },
+        "comments": [
+          {
+            "id": "comment1",
+            "author": "another_dev",
+            "body": "I completely agree! Kilo Code's context awareness is outstanding. Have you tried the Debug mode yet?",
+            "body_html": "<p>I completely agree! Kilo Code's context awareness is outstanding. Have you tried the Debug mode yet?</p>",
+            "created_utc": 1704064200,
+            "created_date": "2024-01-01T00:05:40.000000Z",
+            "score": 23,
+            "depth": 0,
+            "parent_id": "t3_sample1",
+            "subreddit": "Programming",
+            "link_id": "t3_sample1",
+            "permalink": "/r/Programming/comments/sample1/kilo_code_review/comment1/",
+            "stickied": false,
+            "locked": false,
+            "is_submitter": false,
+            "content_type": "comment",
+            "replies": []
+          }
+        ],
+        "statistics": {
+          "total_comments_extracted": 1,
+          "post_score": 89,
+          "post_num_comments": 34,
+          "subreddit": "Programming",
+          "content_type": "self_post",
+          "extraction_quality": "high"
+        }
+      },
+      "relevance_scoring": {
+        "relevance_score": 100,
+        "keyword_score": 65,
+        "context_score": 15,
+        "content_type_bonus": 20,
+        "priority_level": "direct_kilo_mentions",
+        "matched_keywords": [
+          "Direct Kilo: kilo code",
+          "AI Assistant: ai pair programming",
+          "Programming Tool: vs code"
+        ],
+        "matched_phrases": [
+          "pair programming"
+        ],
+        "content_type": "comparison",
+        "scoring_rationale": "High-priority: Direct Kilo Code relevance detected; Keywords matched: Direct Kilo: kilo code, AI Assistant: ai pair programming, Programming Tool: vs code; Context phrases: pair programming; Content type bonus: comparison",
+        "is_high_value": true
+      },
+      "engagement_potential": 0.7960000000000002,
+      "scoring_timestamp": "2026-01-02T23:53:52.347339Z"
+    },
+    {
+      "content_type": "comment",
+      "original_data": {
+        "id": "comment1",
+        "author": "another_dev",
+        "body": "I completely agree! Kilo Code's context awareness is outstanding. Have you tried the Debug mode yet?",
+        "body_html": "<p>I completely agree! Kilo Code's context awareness is outstanding. Have you tried the Debug mode yet?</p>",
+        "created_utc": 1704064200,
+        "created_date": "2024-01-01T00:05:40.000000Z",
+        "score": 23,
+        "depth": 0,
+        "parent_id": "t3_sample1",
+        "subreddit": "Programming",
+        "link_id": "t3_sample1",
+        "permalink": "/r/Programming/comments/sample1/kilo_code_review/comment1/",
+        "stickied": false,
+        "locked": false,
+        "is_submitter": false,
+        "content_type": "comment",
+        "replies": []
+      },
+      "relevance_scoring": {
+        "relevance_score": 45,
+        "keyword_score": 30,
+        "context_score": 0,
+        "content_type_bonus": 15,
+        "priority_level": "programming_tools",
+        "matched_keywords": [
+          "Direct Kilo: kilo code"
+        ],
+        "matched_phrases": [],
+        "content_type": "question",
+        "scoring_rationale": "Low-priority: General programming tool mention; Keywords matched: Direct Kilo: kilo code; Content type bonus: question",
+        "is_high_value": false
+      },
+      "engagement_potential": 0.09200000000000001,
+      "scoring_timestamp": "2026-01-02T23:53:52.347339Z",
+      "parent_post_title": "Just tried Kilo Code - really impressed with the AI assistant features!"
+    },
+    {
+      "content_type": "post",
+      "original_data": {
+        "extraction_info": {
+          "extracted_at": "2026-01-02T23:53:52.347339Z",
+          "source_url": "https://reddit.com/r/vscode/comments/sample2/ai_extensions_comparison/",
+          "clean_url": "https://reddit.com/r/vscode/comments/sample2/ai_extensions_comparison",
+          "json_api_url": "https://old.reddit.com/r/vscode/comments/sample2/ai_extensions_comparison.json",
+          "extraction_method": "Sample Data",
+          "success": true
+        },
+        "post": {
+          "url": "https://reddit.com/r/vscode/comments/sample2/ai_extensions_comparison/",
+          "title": "Best AI coding extensions for VS Code in 2024? Comparing GitHub Copilot, Tabnine, and others",
+          "author": "vscode_user",
+          "subreddit": "vscode",
+          "created_utc": 1704150662,
+          "created_date": "2024-01-02T00:00:00.000000Z",
+          "score": 156,
+          "upvote_ratio": 0.88,
+          "num_comments": 67,
+          "post_hint": "",
+          "is_self": true,
+          "is_video": false,
+          "is_gallery": false,
+          "link_flair_text": "Question",
+          "over_18": false,
+          "spoiler": false,
+          "locked": false,
+          "stickied": false,
+          "archived": false,
+          "content": "I'm looking for recommendations on the best AI coding extensions for VS Code. I've tried GitHub Copilot but I'm curious about other options like Tabnine, CodeWhisperer, and newer players in the space. What are your experiences with these AI assistants for coding productivity?",
+          "content_type": "self_post"
+        },
+        "comments": [
+          {
+            "id": "comment2",
+            "author": "ai_expert",
+            "body": "You should definitely check out Kilo Code - it's completely free and has some amazing features like the Orchestrator mode that the paid ones don't have.",
+            "body_html": "<p>You should definitely check out Kilo Code - it's completely free and has some amazing features like the Orchestrator mode that the paid ones don't have.</p>",
+            "created_utc": 1704150960,
+            "created_date": "2024-01-02T00:05:00.000000Z",
+            "score": 45,
+            "depth": 0,
+            "parent_id": "t3_sample2",
+            "subreddit": "vscode",
+            "link_id": "t3_sample2",
+            "permalink": "/r/vscode/comments/sample2/ai_extensions_comparison/comment2/",
+            "stickied": false,
+            "locked": false,
+            "is_submitter": false,
+            "content_type": "comment",
+            "replies": []
+          }
+        ],
+        "statistics": {
+          "total_comments_extracted": 1,
+          "post_score": 156,
+          "post_num_comments": 67,
+          "subreddit": "vscode",
+          "content_type": "self_post",
+          "extraction_quality": "high"
+        }
+      },
+      "relevance_scoring": {
+        "relevance_score": 65,
+        "keyword_score": 35,
+        "context_score": 15,
+        "content_type_bonus": 15,
+        "priority_level": "general_coding_assistants",
+        "matched_keywords": [
+          "AI Assistant: coding productivity",
+          "Programming Tool: vs code"
+        ],
+        "matched_phrases": [
+          "AI coding"
+        ],
+        "content_type": "question",
+        "scoring_rationale": "Medium-priority: Relevant coding assistant topic; Keywords matched: AI Assistant: coding productivity, Programming Tool: vs code; Context phrases: AI coding; Content type bonus: question",
+        "is_high_value": false
+      },
+      "engagement_potential": 0.9520000000000001,
+      "scoring_timestamp": "2026-01-02T23:53:52.347339Z"
+    },
+    {
+      "content_type": "comment",
+      "original_data": {
+        "id": "comment2",
+        "author": "ai_expert",
+        "body": "You should definitely check out Kilo Code - it's completely free and has some amazing features like the Orchestrator mode that the paid ones don't have.",
+        "body_html": "<p>You should definitely check out Kilo Code - it's completely free and has some amazing features like the Orchestrator mode that the paid ones don't have.</p>",
+        "created_utc": 1704150960,
+        "created_date": "2024-01-02T00:05:00.000000Z",
+        "score": 45,
+        "depth": 0,
+        "parent_id": "t3_sample2",
+        "subreddit": "vscode",
+        "link_id": "t3_sample2",
+        "permalink": "/r/vscode/comments/sample2/ai_extensions_comparison/comment2/",
+        "stickied": false,
+        "locked": false,
+        "is_submitter": false,
+        "content_type": "comment",
+        "replies": []
+      },
+      "relevance_scoring": {
+        "relevance_score": 30,
+        "keyword_score": 30,
+        "context_score": 0,
+        "content_type_bonus": 0,
+        "priority_level": "programming_tools",
+        "matched_keywords": [
+          "Direct Kilo: kilo code"
+        ],
+        "matched_phrases": [],
+        "content_type": "general",
+        "scoring_rationale": "Low-priority: General programming tool mention; Keywords matched: Direct Kilo: kilo code",
+        "is_high_value": false
+      },
+      "engagement_potential": 0.18000000000000002,
+      "scoring_timestamp": "2026-01-02T23:53:52.347339Z",
+      "parent_post_title": "Best AI coding extensions for VS Code in 2024? Comparing GitHub Copilot, Tabnine, and others"
+    },
+    {
+      "content_type": "post",
+      "original_data": {
+        "extraction_info": {
+          "extracted_at": "2026-01-02T23:53:52.347339Z",
+          "source_url": "https://reddit.com/r/webdev/comments/sample3/general_web_discussion/",
+          "clean_url": "https://reddit.com/r/webdev/comments/sample3/general_web_discussion",
+          "json_api_url": "https://old.reddit.com/r/webdev/comments/sample3/general_web_discussion.json",
+          "extraction_method": "Sample Data",
+          "success": true
+        },
+        "post": {
+          "url": "https://reddit.com/r/webdev/comments/sample3/general_web_discussion/",
+          "title": "What's your favorite CSS framework and why?",
+          "author": "web_dev_newbie",
+          "subreddit": "webdev",
+          "created_utc": 1704237062,
+          "created_date": "2024-01-03T00:00:00.000000Z",
+          "score": 78,
+          "upvote_ratio": 0.85,
+          "num_comments": 45,
+          "post_hint": "",
+          "is_self": true,
+          "is_video": false,
+          "is_gallery": false,
+          "link_flair_text": "Discussion",
+          "over_18": false,
+          "spoiler": false,
+          "locked": false,
+          "stickied": false,
+          "archived": false,
+          "content": "I'm curious about everyone's preferences for CSS frameworks. Bootstrap, Tailwind, Bulma - which one do you prefer for your projects and what makes it better than the others?",
+          "content_type": "self_post"
+        },
+        "comments": [
+          {
+            "id": "comment3",
+            "author": "css_lover",
+            "body": "Tailwind has completely changed how I approach CSS. The utility-first approach is so much more maintainable than traditional frameworks.",
+            "body_html": "<p>Tailwind has completely changed how I approach CSS. The utility-first approach is so much more maintainable than traditional frameworks.</p>",
+            "created_utc": 1704237360,
+            "created_date": "2024-01-03T00:05:00.000000Z",
+            "score": 12,
+            "depth": 0,
+            "parent_id": "t3_sample3",
+            "subreddit": "webdev",
+            "link_id": "t3_sample3",
+            "permalink": "/r/webdev/comments/sample3/general_web_discussion/comment3/",
+            "stickied": false,
+            "locked": false,
+            "is_submitter": false,
+            "content_type": "comment",
+            "replies": []
+          }
+        ],
+        "statistics": {
+          "total_comments_extracted": 1,
+          "post_score": 78,
+          "post_num_comments": 45,
+          "subreddit": "webdev",
+          "content_type": "self_post",
+          "extraction_quality": "high"
+        }
+      },
+      "relevance_scoring": {
+        "relevance_score": 15,
+        "keyword_score": 0,
+        "context_score": 0,
+        "content_type_bonus": 15,
+        "priority_level": "irrelevant",
+        "matched_keywords": [],
+        "matched_phrases": [],
+        "content_type": "question",
+        "scoring_rationale": "Irrelevant: No meaningful coding assistant context; Content type bonus: question",
+        "is_high_value": false
+      },
+      "engagement_potential": 0.8120000000000002,
+      "scoring_timestamp": "2026-01-02T23:53:52.347339Z"
+    },
+    {
+      "content_type": "comment",
+      "original_data": {
+        "id": "comment3",
+        "author": "css_lover",
+        "body": "Tailwind has completely changed how I approach CSS. The utility-first approach is so much more maintainable than traditional frameworks.",
+        "body_html": "<p>Tailwind has completely changed how I approach CSS. The utility-first approach is so much more maintainable than traditional frameworks.</p>",
+        "created_utc": 1704237360,
+        "created_date": "2024-01-03T00:05:00.000000Z",
+        "score": 12,
+        "depth": 0,
+        "parent_id": "t3_sample3",
+        "subreddit": "webdev",
+        "link_id": "t3_sample3",
+        "permalink": "/r/webdev/comments/sample3/general_web_discussion/comment3/",
+        "stickied": false,
+        "locked": false,
+        "is_submitter": false,
+        "content_type": "comment",
+        "replies": []
+      },
+      "relevance_scoring": {
+        "relevance_score": 0,
+        "keyword_score": 0,
+        "context_score": 0,
+        "content_type_bonus": 0,
+        "priority_level": "irrelevant",
+        "matched_keywords": [],
+        "matched_phrases": [],
+        "content_type": "general",
+        "scoring_rationale": "Irrelevant: No meaningful coding assistant context",
+        "is_high_value": false
+      },
+      "engagement_potential": 0.048,
+      "scoring_timestamp": "2026-01-02T23:53:52.347339Z",
+      "parent_post_title": "What's your favorite CSS framework and why?"
+    }
+  ],
+  "high_value_content": [
+    {
+      "content_type": "post",
+      "original_data": {
+        "extraction_info": {
+          "extracted_at": "2026-01-02T23:53:52.347339Z",
+          "source_url": "https://reddit.com/r/Programming/comments/sample1/kilo_code_review/",
+          "clean_url": "https://reddit.com/r/Programming/comments/sample1/kilo_code_review",
+          "json_api_url": "https://old.reddit.com/r/Programming/comments/sample1/kilo_code_review.json",
+          "extraction_method": "Sample Data",
+          "success": true
+        },
+        "post": {
+          "url": "https://reddit.com/r/Programming/comments/sample1/kilo_code_review/",
+          "title": "Just tried Kilo Code - really impressed with the AI assistant features!",
+          "author": "dev_user123",
+          "subreddit": "Programming",
+          "created_utc": 1704063862,
+          "created_date": "2024-01-01T00:00:00.000000Z",
+          "score": 89,
+          "upvote_ratio": 0.92,
+          "num_comments": 34,
+          "post_hint": "",
+          "is_self": true,
+          "is_video": false,
+          "is_gallery": false,
+          "link_flair_text": "Discussion",
+          "over_18": false,
+          "spoiler": false,
+          "locked": false,
+          "stickied": false,
+          "archived": false,
+          "content": "Kilo Code has completely changed my coding workflow. The AI pair programming features are incredible - it understands context better than any other assistant I've used. The VS Code integration is seamless and the Orchestrator mode helps me break down complex tasks perfectly.",
+          "content_type": "self_post"
+        },
+        "comments": [
+          {
+            "id": "comment1",
+            "author": "another_dev",
+            "body": "I completely agree! Kilo Code's context awareness is outstanding. Have you tried the Debug mode yet?",
+            "body_html": "<p>I completely agree! Kilo Code's context awareness is outstanding. Have you tried the Debug mode yet?</p>",
+            "created_utc": 1704064200,
+            "created_date": "2024-01-01T00:05:40.000000Z",
+            "score": 23,
+            "depth": 0,
+            "parent_id": "t3_sample1",
+            "subreddit": "Programming",
+            "link_id": "t3_sample1",
+            "permalink": "/r/Programming/comments/sample1/kilo_code_review/comment1/",
+            "stickied": false,
+            "locked": false,
+            "is_submitter": false,
+            "content_type": "comment",
+            "replies": []
+          }
+        ],
+        "statistics": {
+          "total_comments_extracted": 1,
+          "post_score": 89,
+          "post_num_comments": 34,
+          "subreddit": "Programming",
+          "content_type": "self_post",
+          "extraction_quality": "high"
+        }
+      },
+      "relevance_scoring": {
+        "relevance_score": 100,
+        "keyword_score": 65,
+        "context_score": 15,
+        "content_type_bonus": 20,
+        "priority_level": "direct_kilo_mentions",
+        "matched_keywords": [
+          "Direct Kilo: kilo code",
+          "AI Assistant: ai pair programming",
+          "Programming Tool: vs code"
+        ],
+        "matched_phrases": [
+          "pair programming"
+        ],
+        "content_type": "comparison",
+        "scoring_rationale": "High-priority: Direct Kilo Code relevance detected; Keywords matched: Direct Kilo: kilo code, AI Assistant: ai pair programming, Programming Tool: vs code; Context phrases: pair programming; Content type bonus: comparison",
+        "is_high_value": true
+      },
+      "engagement_potential": 0.7960000000000002,
+      "scoring_timestamp": "2026-01-02T23:53:52.347339Z"
+    }
+  ],
+  "scoring_metadata": {
+    "kb_keywords_count": 4,
+    "kb_context_phrases_count": 3,
+    "priority_levels_configured": 6,
+    "content_types_analyzed": [
+      "comparison",
+      "question",
+      "general"
+    ]
+  },
+  "processing_info": {
+    "processing_timestamp": "2026-01-02T23:53:52.347339Z",
+    "input_file": "data/reddit_content_extracted.json",
+    "output_file": "data/reddit_scored_content.json",
+    "processor_version": "1.0.0",
+    "scoring_algorithm": "Advanced multi-level relevance scoring with comprehensive knowledge base",
+    "knowledge_base_source": "c:\\Users\\Desktop\\Documents\\Kilo_knowledge_full.json"
+  }
+}

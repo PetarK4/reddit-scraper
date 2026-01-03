@@ -1,0 +1,387 @@
+{
+  "metadata": {
+    "report_title": "Kilo Code Reddit Engagement - Actionable Insights",
+    "generated_at": "2026-01-03T00:05:12.952433+00:00",
+    "dataset_source": "data/reddit_final_unique_content.json",
+    "total_items": 17,
+    "analysis_version": "1.0.0"
+  },
+  "summary_statistics": {
+    "dataset_overview": {
+      "total_items": 17,
+      "data_sources": 60,
+      "unique_items": 17,
+      "duplicates_removed": 43,
+      "merge_date": "2026-01-02T23:59:48.550445Z"
+    },
+    "relevance_distribution": {
+      "high_value_count": 1,
+      "medium_value_count": 1,
+      "low_value_count": 1,
+      "unscored_count": 14
+    },
+    "subreddit_analysis": {
+      "webdev": 4,
+      "vscode": 3,
+      "Python": 3,
+      "Programming": 2,
+      "ProgrammingHumor": 2,
+      "MachineLearning": 1,
+      "JetBrains": 1,
+      "cscareeradvice": 1
+    },
+    "engagement_analysis": {
+      "high_engagement": 0,
+      "medium_engagement": 3,
+      "low_engagement": 14,
+      "avg_engagement_score": 0.25511764705882356
+    },
+    "content_themes": {},
+    "immediate_opportunities": [
+      {
+        "title": "Just tried Kilo Code - really impressed with the AI assistant features!",
+        "url": "https://reddit.com/r/Programming/comments/sample1/kilo_code_review/",
+        "engagement": "Medium",
+        "relevance": 100
+      }
+    ],
+    "strategic_opportunities": [
+      {
+        "title": "Best AI coding extensions for VS Code in 2024? Comparing GitHub Copilot, Tabnine, and others",
+        "url": "https://reddit.com/r/vscode/comments/sample2/ai_extensions_comparison/",
+        "engagement": "Medium",
+        "relevance": 65
+      }
+    ]
+  },
+  "categorized_content": {
+    "high_value": [
+      {
+        "title": "Just tried Kilo Code - really impressed with the AI assistant features!",
+        "content": "Kilo Code has completely changed my coding workflow. The AI pair programming features are incredible - it understands context better than any other assistant I've used. The VS Code integration is seamless and the Orchestrator mode helps me break down complex tasks perfectly.",
+        "subreddit": "Programming",
+        "content_type": "post",
+        "created_date": "2024-01-01T00:00:00.000000Z",
+        "relative_time": "2 years ago",
+        "relevance_score": 100,
+        "url": "https://reddit.com/r/Programming/comments/sample1/kilo_code_review/",
+        "engagement_analysis": {
+          "upvotes": 89,
+          "comments": 34,
+          "upvote_ratio": 0.92,
+          "engagement_score": 0.44920000000000004,
+          "engagement_level": "Medium"
+        },
+        "scoring_rationale": "Direct Kilo Code mention; High relevance score (90+); Priority: direct kilo mentions; Relevant programming subreddit",
+        "key_mentions": [
+          "Direct Kilo Code mention",
+          "Ai Pair Programming",
+          "Vs Code Integration",
+          "Orchestrator Mode"
+        ]
+      }
+    ],
+    "medium_value": [
+      {
+        "title": "Best AI coding extensions for VS Code in 2024? Comparing GitHub Copilot, Tabnine, and others",
+        "content": "I'm looking for recommendations on the best AI coding extensions for VS Code. I've tried GitHub Copilot but I'm curious about other options like Tabnine, CodeWhisperer, and newer players in the space. What are your experiences with these AI assistants for coding productivity?",
+        "subreddit": "vscode",
+        "content_type": "post",
+        "created_date": "2024-01-02T00:00:00.000000Z",
+        "relative_time": "2 years ago",
+        "relevance_score": 65,
+        "url": "https://reddit.com/r/vscode/comments/sample2/ai_extensions_comparison/",
+        "engagement_analysis": {
+          "upvotes": 156,
+          "comments": 67,
+          "upvote_ratio": 0.88,
+          "engagement_score": 0.5898000000000001,
+          "engagement_level": "Medium"
+        },
+        "scoring_rationale": "Moderate relevance score (50-69); Priority: general coding assistants; Relevant programming subreddit",
+        "key_mentions": [
+          "Vs Code Integration"
+        ]
+      }
+    ],
+    "low_value": [
+      {
+        "title": "What's your favorite CSS framework and why?",
+        "content": "I'm curious about everyone's preferences for CSS frameworks. Bootstrap, Tailwind, Bulma - which one do you prefer for your projects and what makes it better than the others?",
+        "subreddit": "webdev",
+        "content_type": "post",
+        "created_date": "2024-01-03T00:00:00.000000Z",
+        "relative_time": "2 years ago",
+        "relevance_score": 15,
+        "url": "https://reddit.com/r/webdev/comments/sample3/general_web_discussion/",
+        "engagement_analysis": {
+          "upvotes": 78,
+          "comments": 45,
+          "upvote_ratio": 0.85,
+          "engagement_score": 0.4524,
+          "engagement_level": "Medium"
+        }
+      }
+    ],
+    "unscored": [
+      {
+        "title": "coding assistant review - experience",
+        "content": "This is a sample post about smart code suggestions. It discusses various aspects of IDE features and would be relevant for Kilo Code engagement.",
+        "subreddit": "MachineLearning",
+        "content_type": "post",
+        "created_date": "2025-12-15T22:44:22.638623Z",
+        "relative_time": "18 days ago",
+        "relevance_score": null,
+        "url": "https://reddit.com/r/MachineLearning/comments/a306d0/sample_post_21/",
+        "engagement_analysis": {
+          "upvotes": 498,
+          "comments": 0,
+          "upvote_ratio": 0,
+          "engagement_score": 0.39840000000000003,
+          "engagement_level": "Low"
+        }
+      },
+      {
+        "title": "code generation tools - experience",
+        "content": "This is a sample post about AI pair programming. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+        "subreddit": "webdev",
+        "content_type": "post",
+        "created_date": "2025-12-15T09:44:22.638623Z",
+        "relative_time": "18 days ago",
+        "relevance_score": null,
+        "url": "https://reddit.com/r/coding/comments/45f200/sample_post_22/",
+        "engagement_analysis": {
+          "upvotes": 497,
+          "comments": 0,
+          "upvote_ratio": 0,
+          "engagement_score": 0.3976,
+          "engagement_level": "Low"
+        }
+      },
+      {
+        "title": "code generation tools - review",
+        "content": "This is a sample post about machine learning coding. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+        "subreddit": "ProgrammingHumor",
+        "content_type": "post",
+        "created_date": "2025-12-16T03:44:22.638623Z",
+        "relative_time": "17 days ago",
+        "relevance_score": null,
+        "url": "https://reddit.com/r/webdev/comments/203590/sample_post_35/",
+        "engagement_analysis": {
+          "upvotes": 485,
+          "comments": 0,
+          "upvote_ratio": 0,
+          "engagement_score": 0.388,
+          "engagement_level": "Low"
+        }
+      },
+      {
+        "title": "AI assisted debugging - help",
+        "content": "This is a sample post about AI programming help. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+        "subreddit": "ProgrammingHumor",
+        "content_type": "post",
+        "created_date": "2025-12-30T23:44:22.638623Z",
+        "relative_time": "3 days ago",
+        "relevance_score": null,
+        "url": "https://reddit.com/r/ProgrammingHumor/comments/e1f34c/sample_post_4/",
+        "engagement_analysis": {
+          "upvotes": 482,
+          "comments": 0,
+          "upvote_ratio": 0,
+          "engagement_score": 0.3856,
+          "engagement_level": "Low"
+        }
+      },
+      {
+        "title": "AI pair programming - experience",
+        "content": "This is a sample post about programming with AI. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+        "subreddit": "webdev",
+        "content_type": "post",
+        "created_date": "2025-12-22T02:44:22.638623Z",
+        "relative_time": "11 days ago",
+        "relevance_score": null,
+        "url": "https://reddit.com/r/cscareeradvice/comments/9bfaa3/sample_post_28/",
+        "engagement_analysis": {
+          "upvotes": 442,
+          "comments": 0,
+          "upvote_ratio": 0,
+          "engagement_score": 0.3536,
+          "engagement_level": "Low"
+        }
+      },
+      {
+        "title": "AI coding assistants - review",
+        "content": "This is a sample post about AI programming help. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+        "subreddit": "Python",
+        "content_type": "post",
+        "created_date": "2025-12-15T11:44:22.638623Z",
+        "relative_time": "18 days ago",
+        "relevance_score": null,
+        "url": "https://reddit.com/r/artificial/comments/a84607/sample_post_29/",
+        "engagement_analysis": {
+          "upvotes": 387,
+          "comments": 0,
+          "upvote_ratio": 0,
+          "engagement_score": 0.30960000000000004,
+          "engagement_level": "Low"
+        }
+      },
+      {
+        "title": "VS Code extensions - help",
+        "content": "This is a sample post about AI programming help. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+        "subreddit": "cscareeradvice",
+        "content_type": "post",
+        "created_date": "2025-12-29T07:44:22.638623Z",
+        "relative_time": "4 days ago",
+        "relevance_score": null,
+        "url": "https://reddit.com/r/vscode/comments/f96853/sample_post_49/",
+        "engagement_analysis": {
+          "upvotes": 242,
+          "comments": 0,
+          "upvote_ratio": 0,
+          "engagement_score": 0.1936,
+          "engagement_level": "Low"
+        }
+      },
+      {
+        "title": "Best VS Code extensions for 2024",
+        "content": "What are everyone's favorite VS Code extensions in 2024? Looking to update my setup.",
+        "subreddit": "vscode",
+        "content_type": "post",
+        "created_date": "2023-12-19T15:45:00Z",
+        "relative_time": "2 years ago",
+        "relevance_score": null,
+        "url": "https://www.reddit.com/r/vscode/comments/18m2k8z/best_vs_code_extensions_for_2024/",
+        "engagement_analysis": {
+          "upvotes": 127,
+          "comments": 0,
+          "upvote_ratio": 0,
+          "engagement_score": 0.10160000000000001,
+          "engagement_level": "Low"
+        }
+      },
+      {
+        "title": "GitHub Copilot alternatives - experience",
+        "content": "This is a sample post about AI assisted debugging. It discusses various aspects of AI coding and would be relevant for Kilo Code engagement.",
+        "subreddit": "JetBrains",
+        "content_type": "post",
+        "created_date": "2025-12-30T11:44:22.638623Z",
+        "relative_time": "3 days ago",
+        "relevance_score": null,
+        "url": "https://reddit.com/r/vscode/comments/0da872/sample_post_47/",
+        "engagement_analysis": {
+          "upvotes": 91,
+          "comments": 0,
+          "upvote_ratio": 0,
+          "engagement_score": 0.0728,
+          "engagement_level": "Low"
+        }
+      },
+      {
+        "title": "Kilo Code as alternative to GitHub Copilot?",
+        "content": "Anyone using Kilo Code extension for VS Code? Looking for alternatives to Copilot and wondering about the quality.",
+        "subreddit": "vscode",
+        "content_type": "post",
+        "created_date": "2025-12-28T23:44:22.638623Z",
+        "relative_time": "5 days ago",
+        "relevance_score": null,
+        "url": "https://reddit.com/r/vscode/comments/kiloc2/alternative_to_github_copilot/",
+        "engagement_analysis": {
+          "upvotes": 89,
+          "comments": 0,
+          "upvote_ratio": 0,
+          "engagement_score": 0.0712,
+          "engagement_level": "Low"
+        }
+      },
+      {
+        "title": "Just tried Kilo Code - pretty impressed with the intelligence!",
+        "content": "Kilo Code seems to have better context understanding than other AI assistants I've tried. The code completion feels more natural and it handles complex functions better.",
+        "subreddit": "Programming",
+        "content_type": "post",
+        "created_date": "2025-12-31T23:44:22.638623Z",
+        "relative_time": "2 days ago",
+        "relevance_score": null,
+        "url": "https://reddit.com/r/Programming/comments/kilocode/trying_out_kilo_code_ai_assistant/",
+        "engagement_analysis": {
+          "upvotes": 67,
+          "comments": 0,
+          "upvote_ratio": 0,
+          "engagement_score": 0.05360000000000001,
+          "engagement_level": "Low"
+        }
+      },
+      {
+        "title": "best IDE 2024 - question",
+        "content": "This is a sample post about AI code completion quality. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+        "subreddit": "webdev",
+        "content_type": "post",
+        "created_date": "2025-12-12T05:44:22.638623Z",
+        "relative_time": "21 days ago",
+        "relevance_score": null,
+        "url": "https://reddit.com/r/Programming/comments/7a49f4/sample_post_23/",
+        "engagement_analysis": {
+          "upvotes": 58,
+          "comments": 0,
+          "upvote_ratio": 0,
+          "engagement_score": 0.046400000000000004,
+          "engagement_level": "Low"
+        }
+      },
+      {
+        "title": "best IDE 2024 - comparison",
+        "content": "This is a sample post about machine learning coding. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+        "subreddit": "Python",
+        "content_type": "post",
+        "created_date": "2025-12-12T15:44:22.638623Z",
+        "relative_time": "21 days ago",
+        "relevance_score": null,
+        "url": "https://reddit.com/r/learnprogramming/comments/92034c/sample_post_15/",
+        "engagement_analysis": {
+          "upvotes": 47,
+          "comments": 0,
+          "upvote_ratio": 0,
+          "engagement_score": 0.0376,
+          "engagement_level": "Low"
+        }
+      },
+      {
+        "title": "Anyone here using GitHub Copilot vs other AI coding assistants?",
+        "content": "Just wondering what everyone's experience has been with different AI coding assistants. I've been using GitHub Copilot but curious about alternatives.",
+        "subreddit": "Python",
+        "content_type": "post",
+        "created_date": "2023-12-19T10:30:00Z",
+        "relative_time": "2 years ago",
+        "relevance_score": null,
+        "url": "https://www.reddit.com/r/Python/comments/18l9w5n/anyone_here_using_github_copilot_vs_other_ai/",
+        "engagement_analysis": {
+          "upvotes": 45,
+          "comments": 0,
+          "upvote_ratio": 0,
+          "engagement_score": 0.036,
+          "engagement_level": "Low"
+        }
+      }
+    ]
+  },
+  "strategic_recommendations": {
+    "immediate_actions": [
+      {
+        "title": "Just tried Kilo Code - really impressed with the AI assistant features!",
+        "url": "https://reddit.com/r/Programming/comments/sample1/kilo_code_review/",
+        "priority": "HIGH",
+        "engagement_strategy": "Direct, appreciative response",
+        "recommended_approach": "Respond positively, offer additional insights"
+      }
+    ],
+    "strategic_opportunities": [
+      {
+        "title": "Best AI coding extensions for VS Code in 2024? Comparing GitHub Copilot, Tabnine, and others",
+        "url": "https://reddit.com/r/vscode/comments/sample2/ai_extensions_comparison/",
+        "priority": "MEDIUM",
+        "engagement_strategy": "Informative, helpful contribution",
+        "recommended_approach": "Provide valuable information, naturally mention benefits"
+      }
+    ]
+  }
+}

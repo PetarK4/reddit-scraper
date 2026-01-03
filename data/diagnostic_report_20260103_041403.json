@@ -1,0 +1,108 @@
+{
+  "strategies_attempted": [
+    "reddit_json_api",
+    "reddit_json_api",
+    "reddit_json_api"
+  ],
+  "strategies_successful": [
+    "reddit_json_api",
+    "reddit_json_api",
+    "reddit_json_api"
+  ],
+  "strategies_failed": [],
+  "posts_found": [
+    {
+      "title": "Build a 100% Local AI Voice Assistant (LangChain + Ollama + Streamlit)",
+      "url": "https://reddit.com/r/programming/comments/1pxvd9d/build_a_100_local_ai_voice_assistant_langchain/",
+      "subreddit": "programming",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": 1766939064.0,
+      "selftext": "",
+      "author": "Special_Community179",
+      "upvote_ratio": 0.14,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "Make Your AI Coding Assistant Actually Understand Your Code (smart-coding-mcp)",
+      "url": "https://reddit.com/r/vscode/comments/1pwtp0s/make_your_ai_coding_assistant_actually_understand/",
+      "subreddit": "vscode",
+      "score": 0,
+      "num_comments": 1,
+      "created_utc": 1766827352.0,
+      "selftext": "",
+      "author": "omarharis",
+      "upvote_ratio": 0.25,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "I built two free VS Code extensions for debugging extensions and coordinating AI agents",
+      "url": "https://reddit.com/r/vscode/comments/1pz6vw1/i_built_two_free_vs_code_extensions_for_debugging/",
+      "subreddit": "vscode",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": 1767064397.0,
+      "selftext": "Hey r/vscode! Just published my first two extensions:\n\n\n\n\\## 🔬 ExtensionLens\n\nDeveloper tools for debugging VS Code extensions:\n\n\\- Inspect all installed extensions and activation times\n\n\\- \\*\\*Click any command to execute it instantly\\*\\*\n\n\\- Auto-detect keybinding &amp; command conflicts\n\n\\- Real-time log monitoring\n\n\n\n\\## ⚡ Conduit\n\nMulti-agent orchestration for AI workflows:\n\n\\- Shared context file for multiple AI assistants\n\n\\- Agents log their work to avoid conflicts\n\n\\- Workflow documents define agent behavior\n\n\\- Git-aware workspace sync\n\n\n\nBoth are \\*\\*free and open source\\*\\*.\n\n\n\n\\*\\*Links:\\*\\*\n\n\\- \\[ExtensionLens\\](https://marketplace.visualstudio.com/items?itemName=NexGenSynapse.extensionlens)\n\n\\- \\[Conduit\\](https://marketplace.visualstudio.com/items?itemName=NexGenSynapse.conduit)\n\n\\- \\[GitHub\\](https://github.com/AlwayzPoppin)\n\n\n\nWould love feedback or feature suggestions!",
+      "author": "Designer-Loss1466",
+      "upvote_ratio": 0.3,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "I built a Python terminal tool with P2P sharing and GUI automation (v7.1)",
+      "url": "https://reddit.com/r/Python/comments/1pxwdfe/i_built_a_python_terminal_tool_with_p2p_sharing/",
+      "subreddit": "Python",
+      "score": 1,
+      "num_comments": 2,
+      "created_utc": 1766941459.0,
+      "selftext": "Hi r/Python!\n\nTwo weeks ago, I shared the first version of **ZAI Shell**, a CLI agent designed to fix its own errors. I received some great feedback, so I've spent the last few weeks rewriting the core architecture.\n\nI just released **v7.1**, which introduces a custom P2P protocol for terminal sharing, a hybrid GUI bridge, and local offline inference.\n\n**Source Code:** [https://github.com/TaklaXBR/zai-shell](https://github.com/TaklaXBR/zai-shell)\n\n# What My Project Does\n\nZAI Shell is a terminal assistant that uses Google Gemini (via `google-generativeai`) to convert natural language into system commands. Unlike standard AI wrappers, it focuses on execution reliability and multi-modal control:\n\n1. **Self-Healing Engine:** If a command fails (e.g., encoding error, wrong shell syntax), it captures the `stderr`, analyzes the error, switches strategies (e.g., from CMD to PowerShell), and retries automatically up to 5 times.\n2. **P2P Terminal Sharing:** I implemented a custom TCP protocol using Python's `socket` and `threading`. It allows you to host a session and let a friend connect (via ngrok) to send commands to your terminal. It acts like a \"Multiplayer Mode\" for your shell.\n3. **GUI Automation Bridge:** Using `pyautogui` and Gemini Vision, it can break out of the terminal to perform GUI tasks (e.g., \"Open Chrome and download Opera GX\"). It takes a screenshot, overlays a grid, and calculates coordinates for clicks.\n\n# Target Audience\n\n* **Sysadmins &amp; DevOps:** Who need a shell that can auto-correct syntax errors across different environments (WSL, PowerShell, Bash).\n* **Python Learners:** Interested in how to implement raw TCP sockets, thread management, and local LLM inference (Phi-2) in a real-world app.\n* **Remote Teams:** The P2P feature is designed for collaborative debugging sessions where screen sharing isn't enough.\n\n# Comparison\n\nMany people asked how this differs from **ShellGPT**, **Open Interpreter**, or **AutoGPT**. My focus is not just generating code, but **executing it reliably** and **sharing the session**.\n\nHere is a breakdown of the key differences:\n\n|**Feature**|**ZAI Shell v7.1**|**ShellGPT**|**Open Interpreter**|**GitHub Copilot CLI**|**AutoGPT**|\n|:-|:-|:-|:-|:-|:-|\n|**Self-Healing**|✅ **Auto-Retry (5 strategies)**|❌ Manual retry|❌ Manual retry|❌ Manual retry|⚠️ Infinite loops possible|\n|**Terminal Sharing**|✅ **P2P (TCP + Ngrok)**|❌ No sharing|❌ No sharing|⚠️ GitHub workflows|❌ No sharing|\n|**GUI Control**|✅ **Native (PyAutoGUI)**|❌ Terminal only|✅ Computer API|❌ Terminal only|⚠️ Via Browser|\n|**Offline Mode**|✅ **Phi-2 (Local GPU/CPU)**|❌ API only|✅ Local (Ollama)|❌ GitHub acct req.|❌ OpenAI API req.|\n|**Cost**|✅ **Free Tier / Local**|⚠️ API costs|⚠️ API costs|❌ Paid Subscription|⚠️ High API costs|\n|**Safety**|✅ **--safe / --show flags**|⚠️ Basic confirm|✅ Approval based|✅ Policy based|⚠️ Autonomous (Risky)|\n\n**Key Takeaways:**\n\n* **vs ShellGPT:** ShellGPT is great for quick snippets, but ZAI is designed for *execution loops*. ZAI tries to fix errors automatically, whereas ShellGPT requires you to copy/paste errors back.\n* **vs Open Interpreter:** Open Interpreter is a powerhouse, but ZAI introduces **P2P Sharing**. You can't natively \"multiplayer\" a terminal session in Open Interpreter easily.\n* **vs AutoGPT:** ZAI is safer. It keeps the human in the loop (unless `--force` is used) and focuses on system tasks rather than vague autonomous goals.\n\n# Technical Implementation Details (v7.1 Update)\n\nThe P2P logic was the hardest part. I had to manage a separate daemon thread for the socket listener to keep the main input loop non-blocking.\n\nHere is a snippet of how the P2P listener handles incoming commands in a non-blocking way:  \n\n\n    def _host_listen_loop(self):\n        \"\"\"Host loop: listen for connections \"\"\"\n        while self.running:\n            try:\n                if self.client_socket is None:\n                    try:\n                        client, addr = self.socket.accept()\n                        self.client_socket = client\n                        self.client_socket.settimeout(0.5)\n                        # ... handshake logic ...\n                    except socket.timeout:\n                        continue\n                else:\n                    # Handle existing connection\n                    # ...\n    \n\nI'd love to hear your feedback on the architecture!",
+      "author": "Exact_Section_556",
+      "upvote_ratio": 0.55,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "I built a full anime ecosystem — API, MCP server &amp; Flutter app 🎉",
+      "url": "https://reddit.com/r/Python/comments/1px4uht/i_built_a_full_anime_ecosystem_api_mcp_server/",
+      "subreddit": "Python",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": 1766860159.0,
+      "selftext": "Hey everyone! I’ve been working on a passion project that turned into a full-stack anime ecosystem — and I wanted to share it with you all. It includes:\n\n\n\n🔥 1) HiAnime API — A powerful REST API for anime data\n\n👉 [https://github.com/Shalin-Shah-2002/Hianime\\_API](https://github.com/Shalin-Shah-2002/Hianime_API)\n\n\n\nThis API scrapes and aggregates data from [HiAnime.to](http://HiAnime.to) and integrates with MyAnimeList (MAL) so you can search, browse, get episode lists, streaming URLs, and even proxy HLS streams for mobile playback. It’s built in Python with FastAPI and has documentation and proxy support tailored for mobile clients.  ￼\n\n\n\n🔥 2) MCP Anime Server — Anime discovery through MCP (Model Context Protocol)\n\n👉 [https://github.com/Shalin-Shah-2002/MCP\\_Anime](https://github.com/Shalin-Shah-2002/MCP_Anime)\n\n\n\nI wrapped the anime data into an MCP server with \\~26 tools like search\\_anime, get\\_popular\\_anime, get\\_anime\\_details, MAL rankings, seasonal fetch, filtering by genre/type — basically a full featured anime backend that works with any MCP-compatible client (e.g., Claude Desktop).  ￼\n\n\n\n🔥 3) OtakuHub Flutter App — A complete Flutter mobile app\n\n👉 [https://github.com/Shalin-Shah-2002/OtakuHub\\_App](https://github.com/Shalin-Shah-2002/OtakuHub_App)\n\n\n\nOn top of the backend projects, I built a Flutter app that consumes the API and delivers the anime experience natively on mobile. It handles searching, browsing, and playback using the proxy URLs to solve mobile stream header issues.  ￼ (Repo has the app code + integration with the API &amp; proxy endpoints.)\n\n\n\n⸻\n\n\n\nWhy this matters:\n\n✅ You get a production-ready API that solves real mobile playback limitations.\n\n✅ You get an MCP server for AI/assistant integrations.\n\n✅ You get a client app that brings it all together.\n\n💡 It’s a real end-to-end anime data stack — from backend scraping + enrichment, to AI-friendly tooling, to real mobile UI.\n\n\n\nWould love feedback, contributions, or ideas for features to add next (recommendations, watchlists, caching, auth, etc)!\n\n\n\nHappy coding 🚀\n\n",
+      "author": "dev_him",
+      "upvote_ratio": 0.21,
+      "strategy": "reddit_json_api"
+    }
+  ],
+  "errors": [],
+  "diagnostics": {
+    "reddit_accessibility": {
+      "accessible": true,
+      "status_code": 200,
+      "headers": {
+        "Connection": "keep-alive",
+        "cache-control": "private, s-maxage=1, max-age=1, must-revalidate",
+        "content-encoding": "gzip",
+        "content-security-policy": "child-src 'self' blob: accounts.google.com;connect-src 'self' events.redditmedia.com o418887.ingest.sentry.io *.redd.it *.reddit.com www.redditstatic.com vimeo.com alb.reddit.com accounts.google.com/gsi/ www.google.com/recaptcha/ w3-reporting.reddit.com reddit-uploaded-emoji.s3-accelerate.amazonaws.com reddit-uploaded-media.s3-accelerate.amazonaws.com reddit-uploaded-video.s3-accelerate.amazonaws.com reddit-subreddit-uploaded-media.s3-accelerate.amazonaws.com wss://*.wss.redditmedia.com wss://gql-realtime.reddit.com *.giphy.com js.stripe.com support.reddithelp.com matrix.redditspace.com www.google.com/ccm/ styles.redditmedia.com a.thumbs.redditmedia.com b.thumbs.redditmedia.com;default-src 'self';font-src 'self' data:;form-action 'self';frame-ancestors 'self' *.reddit.com *.snooguts.net;frame-src 'self' www.reddit.com www.youtube.com www.youtube-nocookie.com player.vimeo.com *.redditmedia.com cdn.embedly.com redgifs.com www.redgifs.com embed.reddit.com accounts.google.com/gsi/ www.google.com/recaptcha/ recaptcha.google.com/recaptcha/ js.stripe.com hooks.stripe.com *.devvit.net td.doubleclick.net/ www.googletagmanager.com/ https://www.tiktok.com/ https://www.instagram.com/;img-src 'self' data: blob: https:;manifest-src 'self' www.redditstatic.com;media-src 'self' blob: data: *.redd.it www.redditstatic.com matrix.redditspace.com;object-src 'none';script-src 'self' 'strict-dynamic' 'report-sample' 'nonce-eVBmw6oGl+B++36oZX9FbA==';style-src 'self' 'unsafe-inline' www.redditstatic.com *.reddit.com accounts.google.com/gsi/style;style-src-attr 'unsafe-inline';worker-src 'self' blob:;report-to csp;report-uri https://w3-reporting-csp.reddit.com/reports",
+        "content-security-policy-report-only": "object-src 'none';script-src 'nonce-eVBmw6oGl+B++36oZX9FbA==' 'report-sample' 'unsafe-eval' 'strict-dynamic' https:;frame-ancestors 'self' *.reddit.com *.snooguts.net;base-uri 'self';report-to csp;report-uri https://w3-reporting-csp.reddit.com/reports",
+        "content-type": "text/html; charset=utf-8",
+        "x-is-wrs": "false",
+        "x-ratelimit-remaining": "498.0",
+        "x-ratelimit-reset": "366",
+        "x-ratelimit-used": "2",
+        "Accept-Ranges": "bytes",
+        "Date": "Sat, 03 Jan 2026 03:13:53 GMT",
+        "Via": "1.1 varnish",
+        "Vary": "Accept-Encoding,accept-language",
+        "Strict-Transport-Security": "max-age=31536000; includeSubdomains",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-XSS-Protection": "1; mode=block",
+        "Set-Cookie": "session_tracker=fcqmogkieqjgpqnbjj.0.1767410033627.Z0FBQUFBQnBXSWx4d3AwVzJmZDN1WGo2OENRbHJYaEhhRk1aLTRDODFWNzJEVnlOS0VCRG1rakY3cGk5bzhHZWZrNVJuNEdwUnhMRzhoeHlZUlUweG9IdnBvZHBkcTNqbnZZaFhDQlZNR2RDeTB1WFVUcFlxY1VoTFFtNXNubUpTYWM3dHdnbnh4bVk; path=/; domain=.reddit.com; secure; SameSite=None; Secure",
+        "Server": "snooserv",
+        "Report-To": "{\"group\": \"w3-reporting-nel\", \"max_age\": 14400, \"include_subdomains\": true,  \"endpoints\": [{ \"url\": \"https://w3-reporting-nel.reddit.com/reports\" }]}, {\"group\": \"w3-reporting\", \"max_age\": 14400, \"include_subdomains\": true, \"endpoints\": [{ \"url\": \"https://w3-reporting.reddit.com/reports\" }]}, {\"group\": \"w3-reporting-csp\", \"max_age\": 14400, \"include_subdomains\": true, \"endpoints\": [{ \"url\": \"https://w3-reporting-csp.reddit.com/reports\" }]}",
+        "NEL": "{\"report_to\": \"w3-reporting-nel\", \"max_age\": 14400, \"include_subdomains\": false, \"success_fraction\": 1.0, \"failure_fraction\": 1.0}",
+        "transfer-encoding": "chunked"
+      },
+      "content_length": 522320
+    }
+  }
+}

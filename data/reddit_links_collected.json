@@ -1,0 +1,549 @@
+{
+  "collection_info": {
+    "collected_at": "2026-01-02T23:44:22.638623Z",
+    "total_posts": 52,
+    "collection_purpose": "Find Reddit posts about Kilo Code for actionable commenting",
+    "method": "Demo implementation with sample data",
+    "note": "Live scraping blocked by Reddit/Google - this is demonstration data",
+    "search_focus": [
+      "Kilo Code mentions",
+      "AI coding assistants",
+      "VS Code / JetBrains workflows",
+      "AI programming tools discussions",
+      "Code completion tools",
+      "Programming IDE comparisons"
+    ],
+    "url_patterns": "Direct post URLs only (/r/.../comments/...)",
+    "data_quality": "High-relevance sample posts for demonstration"
+  },
+  "search_queries_used": [
+    "\"Kilo Code\" OR \"kilo code\" OR \"KiloCode\"",
+    "\"AI coding assistant\" site:reddit.com",
+    "\"VS Code AI\" OR \"JetBrains AI\" site:reddit.com",
+    "\"coding assistant\" site:reddit.com",
+    "\"intelligent code completion\" site:reddit.com",
+    "\"AI IDE\" OR \"AI powered IDE\" site:reddit.com"
+  ],
+  "posts": [
+    {
+      "url": "https://reddit.com/r/MachineLearning/comments/ccd281/sample_post_0/",
+      "title": "VS Code extensions - comparison",
+      "content": "This is a sample post about coding assistant review. It discusses various aspects of IDE features and would be relevant for Kilo Code engagement.",
+      "subreddit": "webdev",
+      "time_posted": "2025-12-11T01:44:22.638623Z",
+      "type": "self",
+      "score": 211,
+      "num_comments": 143
+    },
+    {
+      "url": "https://reddit.com/r/vscode/comments/55d1a0/sample_post_1/",
+      "title": "code generation tools - comparison",
+      "content": "This is a sample post about intelligent IDE features. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+      "subreddit": "javascript",
+      "time_posted": "2025-12-18T07:44:22.638623Z",
+      "type": "link",
+      "score": 318,
+      "num_comments": 122
+    },
+    {
+      "url": "https://reddit.com/r/java/comments/3f31bc/sample_post_2/",
+      "title": "AI coding assistants - question",
+      "content": "This is a sample post about coding assistant review. It discusses various aspects of IDE features and would be relevant for Kilo Code engagement.",
+      "subreddit": "artificial",
+      "time_posted": "2025-12-20T17:44:22.638623Z",
+      "type": "self",
+      "score": 229,
+      "num_comments": 55
+    },
+    {
+      "url": "https://reddit.com/r/java/comments/c3aaec/sample_post_3/",
+      "title": "JetBrains AI features - comparison",
+      "content": "This is a sample post about AI coding assistants. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+      "subreddit": "Programming",
+      "time_posted": "2025-12-20T08:44:22.638623Z",
+      "type": "self",
+      "score": 93,
+      "num_comments": 70
+    },
+    {
+      "url": "https://reddit.com/r/ProgrammingHumor/comments/e1f34c/sample_post_4/",
+      "title": "AI assisted debugging - help",
+      "content": "This is a sample post about AI programming help. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+      "subreddit": "ProgrammingHumor",
+      "time_posted": "2025-12-30T23:44:22.638623Z",
+      "type": "self",
+      "score": 482,
+      "num_comments": 19
+    },
+    {
+      "url": "https://reddit.com/r/learnprogramming/comments/9172cb/sample_post_5/",
+      "title": "VS Code vs PyCharm - review",
+      "content": "This is a sample post about JetBrains AI features. It discusses various aspects of AI coding and would be relevant for Kilo Code engagement.",
+      "subreddit": "learnprogramming",
+      "time_posted": "2025-12-16T15:44:22.638623Z",
+      "type": "link",
+      "score": 348,
+      "num_comments": 66
+    },
+    {
+      "url": "https://reddit.com/r/MachineLearning/comments/dd39d3/sample_post_6/",
+      "title": "programming efficiency tools - question",
+      "content": "This is a sample post about code generation tools. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+      "subreddit": "java",
+      "time_posted": "2025-12-24T00:44:22.638623Z",
+      "type": "link",
+      "score": 107,
+      "num_comments": 22
+    },
+    {
+      "url": "https://reddit.com/r/artificial/comments/c57fa9/sample_post_7/",
+      "title": "AI programming help - help",
+      "content": "This is a sample post about best IDE 2024. It discusses various aspects of AI coding and would be relevant for Kilo Code engagement.",
+      "subreddit": "learnprogramming",
+      "time_posted": "2025-12-06T17:44:22.638623Z",
+      "type": "self",
+      "score": 397,
+      "num_comments": 88
+    },
+    {
+      "url": "https://reddit.com/r/learnprogramming/comments/93992f/sample_post_8/",
+      "title": "VS Code extensions - experience",
+      "content": "This is a sample post about coding assistant review. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+      "subreddit": "javascript",
+      "time_posted": "2025-12-14T06:44:22.638623Z",
+      "type": "self",
+      "score": 451,
+      "num_comments": 5
+    },
+    {
+      "url": "https://reddit.com/r/artificial/comments/e43caf/sample_post_9/",
+      "title": "smart code suggestions - experience",
+      "content": "This is a sample post about coding assistant review. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+      "subreddit": "JetBrains",
+      "time_posted": "2025-12-31T08:44:22.638623Z",
+      "type": "link",
+      "score": 276,
+      "num_comments": 93
+    },
+    {
+      "url": "https://reddit.com/r/javascript/comments/e64d46/sample_post_10/",
+      "title": "programming with AI - comparison",
+      "content": "This is a sample post about AI assisted debugging. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+      "subreddit": "MachineLearning",
+      "time_posted": "2025-12-16T07:44:22.638623Z",
+      "type": "link",
+      "score": 430,
+      "num_comments": 107
+    },
+    {
+      "url": "https://reddit.com/r/cscareeradvice/comments/dd3576/sample_post_11/",
+      "title": "coding assistant review - experience",
+      "content": "This is a sample post about smart code suggestions. It discusses various aspects of AI coding and would be relevant for Kilo Code engagement.",
+      "subreddit": "java",
+      "time_posted": "2025-12-07T00:44:22.638623Z",
+      "type": "link",
+      "score": 77,
+      "num_comments": 144
+    },
+    {
+      "url": "https://reddit.com/r/ProgrammingHumor/comments/a1dee8/sample_post_12/",
+      "title": "code generation tools - help",
+      "content": "This is a sample post about VS Code vs PyCharm. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+      "subreddit": "JetBrains",
+      "time_posted": "2025-12-16T01:44:22.638623Z",
+      "type": "self",
+      "score": 398,
+      "num_comments": 113
+    },
+    {
+      "url": "https://reddit.com/r/learnprogramming/comments/c99446/sample_post_13/",
+      "title": "AI pair programming - comparison",
+      "content": "This is a sample post about coding assistant review. It discusses various aspects of IDE features and would be relevant for Kilo Code engagement.",
+      "subreddit": "MachineLearning",
+      "time_posted": "2025-12-30T22:44:22.638623Z",
+      "type": "link",
+      "score": 140,
+      "num_comments": 47
+    },
+    {
+      "url": "https://reddit.com/r/Programming/comments/3c9041/sample_post_14/",
+      "title": "intelligent code completion - comparison",
+      "content": "This is a sample post about JetBrains AI features. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+      "subreddit": "webdev",
+      "time_posted": "2025-12-08T03:44:22.638623Z",
+      "type": "link",
+      "score": 295,
+      "num_comments": 83
+    },
+    {
+      "url": "https://reddit.com/r/learnprogramming/comments/92034c/sample_post_15/",
+      "title": "best IDE 2024 - comparison",
+      "content": "This is a sample post about machine learning coding. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+      "subreddit": "Python",
+      "time_posted": "2025-12-12T15:44:22.638623Z",
+      "type": "link",
+      "score": 47,
+      "num_comments": 105
+    },
+    {
+      "url": "https://reddit.com/r/Python/comments/fc95d2/sample_post_16/",
+      "title": "programming with AI - question",
+      "content": "This is a sample post about AI coding assistants. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+      "subreddit": "softwareengineering",
+      "time_posted": "2025-12-21T21:44:22.638623Z",
+      "type": "link",
+      "score": 189,
+      "num_comments": 10
+    },
+    {
+      "url": "https://reddit.com/r/coding/comments/030f70/sample_post_17/",
+      "title": "coding assistant review - question",
+      "content": "This is a sample post about VS Code extensions. It discusses various aspects of IDE features and would be relevant for Kilo Code engagement.",
+      "subreddit": "vscode",
+      "time_posted": "2025-12-23T18:44:22.638623Z",
+      "type": "link",
+      "score": 241,
+      "num_comments": 43
+    },
+    {
+      "url": "https://reddit.com/r/vscode/comments/2d8333/sample_post_18/",
+      "title": "intelligent IDE features - comparison",
+      "content": "This is a sample post about intelligent code completion. It discusses various aspects of IDE features and would be relevant for Kilo Code engagement.",
+      "subreddit": "learnprogramming",
+      "time_posted": "2025-12-30T22:44:22.638623Z",
+      "type": "self",
+      "score": 287,
+      "num_comments": 95
+    },
+    {
+      "url": "https://reddit.com/r/cscareeradvice/comments/0167a8/sample_post_19/",
+      "title": "best IDE 2024 - comparison",
+      "content": "This is a sample post about VS Code vs PyCharm. It discusses various aspects of AI coding and would be relevant for Kilo Code engagement.",
+      "subreddit": "webdev",
+      "time_posted": "2025-12-07T01:44:22.638623Z",
+      "type": "self",
+      "score": 369,
+      "num_comments": 29
+    },
+    {
+      "url": "https://reddit.com/r/webdev/comments/a329f1/sample_post_20/",
+      "title": "JetBrains AI features - question",
+      "content": "This is a sample post about intelligent IDE features. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+      "subreddit": "Programming",
+      "time_posted": "2025-12-24T10:44:22.638623Z",
+      "type": "link",
+      "score": 38,
+      "num_comments": 6
+    },
+    {
+      "url": "https://reddit.com/r/MachineLearning/comments/a306d0/sample_post_21/",
+      "title": "coding assistant review - experience",
+      "content": "This is a sample post about smart code suggestions. It discusses various aspects of IDE features and would be relevant for Kilo Code engagement.",
+      "subreddit": "MachineLearning",
+      "time_posted": "2025-12-15T22:44:22.638623Z",
+      "type": "self",
+      "score": 498,
+      "num_comments": 86
+    },
+    {
+      "url": "https://reddit.com/r/coding/comments/45f200/sample_post_22/",
+      "title": "code generation tools - experience",
+      "content": "This is a sample post about AI pair programming. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+      "subreddit": "webdev",
+      "time_posted": "2025-12-15T09:44:22.638623Z",
+      "type": "link",
+      "score": 497,
+      "num_comments": 17
+    },
+    {
+      "url": "https://reddit.com/r/Programming/comments/7a49f4/sample_post_23/",
+      "title": "best IDE 2024 - question",
+      "content": "This is a sample post about AI code completion quality. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+      "subreddit": "webdev",
+      "time_posted": "2025-12-12T05:44:22.638623Z",
+      "type": "self",
+      "score": 58,
+      "num_comments": 32
+    },
+    {
+      "url": "https://reddit.com/r/softwareengineering/comments/2fde9f/sample_post_24/",
+      "title": "intelligent code completion - question",
+      "content": "This is a sample post about AI coding assistants. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+      "subreddit": "softwareengineering",
+      "time_posted": "2025-12-17T20:44:22.638623Z",
+      "type": "self",
+      "score": 332,
+      "num_comments": 68
+    },
+    {
+      "url": "https://reddit.com/r/cscareeradvice/comments/72f7f1/sample_post_25/",
+      "title": "coding assistant review - comparison",
+      "content": "This is a sample post about VS Code extensions. It discusses various aspects of IDE features and would be relevant for Kilo Code engagement.",
+      "subreddit": "Python",
+      "time_posted": "2025-12-09T08:44:22.638623Z",
+      "type": "self",
+      "score": 30,
+      "num_comments": 130
+    },
+    {
+      "url": "https://reddit.com/r/Programming/comments/d48636/sample_post_26/",
+      "title": "programming with AI - experience",
+      "content": "This is a sample post about intelligent code completion. It discusses various aspects of IDE features and would be relevant for Kilo Code engagement.",
+      "subreddit": "cscareeradvice",
+      "time_posted": "2025-12-28T00:44:22.638623Z",
+      "type": "link",
+      "score": 236,
+      "num_comments": 62
+    },
+    {
+      "url": "https://reddit.com/r/Python/comments/b69fb2/sample_post_27/",
+      "title": "AI code completion quality - help",
+      "content": "This is a sample post about programming with AI. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+      "subreddit": "coding",
+      "time_posted": "2025-12-22T17:44:22.638623Z",
+      "type": "self",
+      "score": 172,
+      "num_comments": 62
+    },
+    {
+      "url": "https://reddit.com/r/cscareeradvice/comments/9bfaa3/sample_post_28/",
+      "title": "AI pair programming - experience",
+      "content": "This is a sample post about programming with AI. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+      "subreddit": "webdev",
+      "time_posted": "2025-12-22T02:44:22.638623Z",
+      "type": "self",
+      "score": 442,
+      "num_comments": 93
+    },
+    {
+      "url": "https://reddit.com/r/artificial/comments/a84607/sample_post_29/",
+      "title": "AI coding assistants - review",
+      "content": "This is a sample post about AI programming help. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+      "subreddit": "Python",
+      "time_posted": "2025-12-15T11:44:22.638623Z",
+      "type": "link",
+      "score": 387,
+      "num_comments": 119
+    },
+    {
+      "url": "https://reddit.com/r/MachineLearning/comments/f3735c/sample_post_30/",
+      "title": "intelligent code completion - help",
+      "content": "This is a sample post about AI coding assistants. It discusses various aspects of IDE features and would be relevant for Kilo Code engagement.",
+      "subreddit": "webdev",
+      "time_posted": "2025-12-28T00:44:22.638623Z",
+      "type": "self",
+      "score": 303,
+      "num_comments": 42
+    },
+    {
+      "url": "https://reddit.com/r/Python/comments/e149e2/sample_post_31/",
+      "title": "programming efficiency tools - review",
+      "content": "This is a sample post about programming efficiency tools. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+      "subreddit": "JetBrains",
+      "time_posted": "2025-12-06T05:44:22.638623Z",
+      "type": "link",
+      "score": 215,
+      "num_comments": 91
+    },
+    {
+      "url": "https://reddit.com/r/ProgrammingHumor/comments/33c702/sample_post_32/",
+      "title": "GitHub Copilot alternatives - experience",
+      "content": "This is a sample post about smart code suggestions. It discusses various aspects of IDE features and would be relevant for Kilo Code engagement.",
+      "subreddit": "softwareengineering",
+      "time_posted": "2025-12-19T16:44:22.638623Z",
+      "type": "self",
+      "score": 166,
+      "num_comments": 29
+    },
+    {
+      "url": "https://reddit.com/r/softwareengineering/comments/01c64f/sample_post_33/",
+      "title": "AI assisted debugging - review",
+      "content": "This is a sample post about JetBrains AI features. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+      "subreddit": "artificial",
+      "time_posted": "2025-12-19T00:44:22.638623Z",
+      "type": "self",
+      "score": 329,
+      "num_comments": 11
+    },
+    {
+      "url": "https://reddit.com/r/javascript/comments/df3dd7/sample_post_34/",
+      "title": "AI coding assistants - help",
+      "content": "This is a sample post about smart code suggestions. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+      "subreddit": "java",
+      "time_posted": "2025-12-26T04:44:22.638623Z",
+      "type": "self",
+      "score": 452,
+      "num_comments": 106
+    },
+    {
+      "url": "https://reddit.com/r/webdev/comments/203590/sample_post_35/",
+      "title": "code generation tools - review",
+      "content": "This is a sample post about machine learning coding. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+      "subreddit": "ProgrammingHumor",
+      "time_posted": "2025-12-16T03:44:22.638623Z",
+      "type": "self",
+      "score": 485,
+      "num_comments": 44
+    },
+    {
+      "url": "https://reddit.com/r/webdev/comments/b806c0/sample_post_36/",
+      "title": "VS Code vs PyCharm - comparison",
+      "content": "This is a sample post about machine learning coding. It discusses various aspects of AI coding and would be relevant for Kilo Code engagement.",
+      "subreddit": "MachineLearning",
+      "time_posted": "2025-12-28T06:44:22.638623Z",
+      "type": "self",
+      "score": 468,
+      "num_comments": 31
+    },
+    {
+      "url": "https://reddit.com/r/coding/comments/cc5725/sample_post_37/",
+      "title": "best IDE 2024 - comparison",
+      "content": "This is a sample post about AI pair programming. It discusses various aspects of IDE features and would be relevant for Kilo Code engagement.",
+      "subreddit": "java",
+      "time_posted": "2025-12-30T20:44:22.638623Z",
+      "type": "self",
+      "score": 409,
+      "num_comments": 69
+    },
+    {
+      "url": "https://reddit.com/r/MachineLearning/comments/d7b385/sample_post_38/",
+      "title": "programming efficiency tools - question",
+      "content": "This is a sample post about smart code suggestions. It discusses various aspects of AI coding and would be relevant for Kilo Code engagement.",
+      "subreddit": "webdev",
+      "time_posted": "2025-12-20T07:44:22.638623Z",
+      "type": "self",
+      "score": 418,
+      "num_comments": 42
+    },
+    {
+      "url": "https://reddit.com/r/softwareengineering/comments/5fe12e/sample_post_39/",
+      "title": "JetBrains AI features - question",
+      "content": "This is a sample post about JetBrains AI features. It discusses various aspects of AI coding and would be relevant for Kilo Code engagement.",
+      "subreddit": "MachineLearning",
+      "time_posted": "2025-12-23T20:44:22.638623Z",
+      "type": "self",
+      "score": 168,
+      "num_comments": 78
+    },
+    {
+      "url": "https://reddit.com/r/MachineLearning/comments/3e2d20/sample_post_40/",
+      "title": "machine learning coding - help",
+      "content": "This is a sample post about JetBrains AI features. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+      "subreddit": "MachineLearning",
+      "time_posted": "2025-12-21T15:44:22.638623Z",
+      "type": "self",
+      "score": 402,
+      "num_comments": 58
+    },
+    {
+      "url": "https://reddit.com/r/webdev/comments/9cacd3/sample_post_41/",
+      "title": "machine learning coding - review",
+      "content": "This is a sample post about intelligent code completion. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+      "subreddit": "javascript",
+      "time_posted": "2025-12-16T04:44:22.638623Z",
+      "type": "link",
+      "score": 39,
+      "num_comments": 46
+    },
+    {
+      "url": "https://reddit.com/r/ProgrammingHumor/comments/ddad69/sample_post_42/",
+      "title": "VS Code extensions - experience",
+      "content": "This is a sample post about AI assisted debugging. It discusses various aspects of IDE features and would be relevant for Kilo Code engagement.",
+      "subreddit": "MachineLearning",
+      "time_posted": "2025-12-10T18:44:22.638623Z",
+      "type": "link",
+      "score": 261,
+      "num_comments": 60
+    },
+    {
+      "url": "https://reddit.com/r/webdev/comments/46eece/sample_post_43/",
+      "title": "JetBrains AI features - help",
+      "content": "This is a sample post about coding assistant review. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+      "subreddit": "JetBrains",
+      "time_posted": "2025-12-08T08:44:22.638623Z",
+      "type": "link",
+      "score": 367,
+      "num_comments": 3
+    },
+    {
+      "url": "https://reddit.com/r/cscareeradvice/comments/532c6e/sample_post_44/",
+      "title": "intelligent IDE features - comparison",
+      "content": "This is a sample post about coding assistant review. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+      "subreddit": "artificial",
+      "time_posted": "2025-12-07T10:44:22.638623Z",
+      "type": "link",
+      "score": 122,
+      "num_comments": 73
+    },
+    {
+      "url": "https://reddit.com/r/vscode/comments/ac686b/sample_post_45/",
+      "title": "coding assistant review - comparison",
+      "content": "This is a sample post about VS Code vs PyCharm. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+      "subreddit": "softwareengineering",
+      "time_posted": "2025-12-29T11:44:22.638623Z",
+      "type": "link",
+      "score": 457,
+      "num_comments": 59
+    },
+    {
+      "url": "https://reddit.com/r/Programming/comments/b4fa84/sample_post_46/",
+      "title": "programming with AI - question",
+      "content": "This is a sample post about intelligent IDE features. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+      "subreddit": "java",
+      "time_posted": "2025-12-14T21:44:22.638623Z",
+      "type": "self",
+      "score": 134,
+      "num_comments": 54
+    },
+    {
+      "url": "https://reddit.com/r/vscode/comments/0da872/sample_post_47/",
+      "title": "GitHub Copilot alternatives - experience",
+      "content": "This is a sample post about AI assisted debugging. It discusses various aspects of AI coding and would be relevant for Kilo Code engagement.",
+      "subreddit": "JetBrains",
+      "time_posted": "2025-12-30T11:44:22.638623Z",
+      "type": "self",
+      "score": 91,
+      "num_comments": 86
+    },
+    {
+      "url": "https://reddit.com/r/ProgrammingHumor/comments/7dcc24/sample_post_48/",
+      "title": "machine learning coding - help",
+      "content": "This is a sample post about coding assistant review. It discusses various aspects of VS Code and would be relevant for Kilo Code engagement.",
+      "subreddit": "softwareengineering",
+      "time_posted": "2025-12-17T21:44:22.638623Z",
+      "type": "link",
+      "score": 254,
+      "num_comments": 41
+    },
+    {
+      "url": "https://reddit.com/r/vscode/comments/f96853/sample_post_49/",
+      "title": "VS Code extensions - help",
+      "content": "This is a sample post about AI programming help. It discusses various aspects of programming tools and would be relevant for Kilo Code engagement.",
+      "subreddit": "cscareeradvice",
+      "time_posted": "2025-12-29T07:44:22.638623Z",
+      "type": "link",
+      "score": 242,
+      "num_comments": 72
+    },
+    {
+      "url": "https://reddit.com/r/Programming/comments/kilocode/trying_out_kilo_code_ai_assistant/",
+      "title": "Just tried Kilo Code - pretty impressed with the intelligence!",
+      "content": "Kilo Code seems to have better context understanding than other AI assistants I've tried. The code completion feels more natural and it handles complex functions better.",
+      "subreddit": "Programming",
+      "time_posted": "2025-12-31T23:44:22.638623Z",
+      "type": "self",
+      "score": 67,
+      "num_comments": 23
+    },
+    {
+      "url": "https://reddit.com/r/vscode/comments/kiloc2/alternative_to_github_copilot/",
+      "title": "Kilo Code as alternative to GitHub Copilot?",
+      "content": "Anyone using Kilo Code extension for VS Code? Looking for alternatives to Copilot and wondering about the quality.",
+      "subreddit": "vscode",
+      "time_posted": "2025-12-28T23:44:22.638623Z",
+      "type": "self",
+      "score": 89,
+      "num_comments": 34
+    }
+  ]
+}

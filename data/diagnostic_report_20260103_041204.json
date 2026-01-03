@@ -1,0 +1,214 @@
+{
+  "strategies_attempted": [
+    "reddit_json_api",
+    "reddit_json_api"
+  ],
+  "strategies_successful": [
+    "reddit_json_api",
+    "reddit_json_api"
+  ],
+  "strategies_failed": [],
+  "posts_found": [
+    {
+      "title": "I built two free VS Code extensions for debugging extensions and coordinating AI agents",
+      "url": "https://reddit.com/r/vscode/comments/1pz6vw1/i_built_two_free_vs_code_extensions_for_debugging/",
+      "subreddit": "vscode",
+      "score": 0,
+      "num_comments": 0,
+      "created_utc": 1767064397.0,
+      "selftext": "Hey r/vscode! Just published my first two extensions:\n\n\n\n\\## 🔬 ExtensionLens\n\nDeveloper tools for debugging VS Code extensions:\n\n\\- Inspect all installed extensions and activation times\n\n\\- \\*\\*Click any command to execute it instantly\\*\\*\n\n\\- Auto-detect keybinding &amp; command conflicts\n\n\\- Real-time log monitoring\n\n\n\n\\## ⚡ Conduit\n\nMulti-agent orchestration for AI workflows:\n\n\\- Shared context file for multiple AI assistants\n\n\\- Agents log their work to avoid conflicts\n\n\\- Workflow documents define agent behavior\n\n\\- Git-aware workspace sync\n\n\n\nBoth are \\*\\*free and open source\\*\\*.\n\n\n\n\\*\\*Links:\\*\\*\n\n\\- \\[ExtensionLens\\](https://marketplace.visualstudio.com/items?itemName=NexGenSynapse.extensionlens)\n\n\\- \\[Conduit\\](https://marketplace.visualstudio.com/items?itemName=NexGenSynapse.conduit)\n\n\\- \\[GitHub\\](https://github.com/AlwayzPoppin)\n\n\n\nWould love feedback or feature suggestions!",
+      "author": "Designer-Loss1466",
+      "upvote_ratio": 0.25,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "VS Code extension that renders markdown content while editing + allows wiki links?",
+      "url": "https://reddit.com/r/vscode/comments/1q0r6rc/vs_code_extension_that_renders_markdown_content/",
+      "subreddit": "vscode",
+      "score": 7,
+      "num_comments": 11,
+      "created_utc": 1767226597.0,
+      "selftext": "Does this exist? I like Foam, but would love if I could have it rendered as I edit. I know there are some that do that, but they get rid of the foam-style wiki linking features... surprised this doesn't exist.",
+      "author": "Dioxic",
+      "upvote_ratio": 1.0,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "I built a VS Code extension that remembers my session context for me",
+      "url": "https://reddit.com/r/vscode/comments/1pyjzae/i_built_a_vs_code_extension_that_remembers_my/",
+      "subreddit": "vscode",
+      "score": 11,
+      "num_comments": 2,
+      "created_utc": 1767007710.0,
+      "selftext": "Built a tool to fight context switching. It tracks the IDE session so you can ask it about your progress. Is this useful?",
+      "author": "That-Vanilla1513",
+      "upvote_ratio": 0.76,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "How to solve this Vs code's extension \"There is no data provider registered that can provide view data\" problem?",
+      "url": "https://reddit.com/r/vscode/comments/1pxp4w5/how_to_solve_this_vs_codes_extension_there_is_no/",
+      "subreddit": "vscode",
+      "score": 3,
+      "num_comments": 2,
+      "created_utc": 1766921059.0,
+      "selftext": "https://preview.redd.it/mxg3popuix9g1.png?width=2560&amp;format=png&amp;auto=webp&amp;s=0290cdbff3a8b6b65ea6679f1b1dc2f5667bd89b\n\nI have seen this video: **Set Up SQL Server with Docker in 3 minutes** and stuck at the New Deployment process. I ask the Channel Owner but he didn't or have yet to answer",
+      "author": "Any_Track3638",
+      "upvote_ratio": 1.0,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "Built under 1ms JSON compiler for VS Code - JSON -&gt; TS/Rust/Go + Formatter (OSS)",
+      "url": "https://reddit.com/r/vscode/comments/1pzd9jf/built_under_1ms_json_compiler_for_vs_code_json/",
+      "subreddit": "vscode",
+      "score": 0,
+      "num_comments": 2,
+      "created_utc": 1767085005.0,
+      "selftext": "🚀 Released: JSON Formatter, Validator &amp; Compiler - VS Code Extension\n\nTransform messy API JSON into production-ready TypeScript interfaces, Go structs (w/ JSON tags), Rust Serde structs &amp; SQL schemas in **under 1ms**!\n\n✨ **Key Features:**\n• Auto-format on save (2/4 spaces)  \n• Real-time validation\n• Minify/sort keys/copy formatted  \n• **12 commands total** + webview pipeline\n\n📦 **Install:** https://marketplace.visualstudio.com/items?itemName=beni-f.json-formatter-validator-extension\n⭐ **GitHub:** https://github.com/beni-f/json-fvc\n\n**DEMO:** Paste API response → \"🚀 JSON Compiler Pipeline\" → Copy TS/Go/Rust/SQL instantly!\n\n🎯 **Good First Issues:**\n• Python dataclasses support \n• JSON Schema export\n• Custom SQL dialects\n• Tree view navigator\n\nFull-stack devs: Never manually type interfaces again! MIT licensed, zero deps, pure TypeScript.\n\nFeedback? Features? Try it → Star it → Contribute! 🔥\n",
+      "author": "BeniFissha",
+      "upvote_ratio": 0.09,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "VS Code resets workspace color customization on reopen",
+      "url": "https://reddit.com/r/vscode/comments/1pxmpt5/vs_code_resets_workspace_color_customization_on/",
+      "subreddit": "vscode",
+      "score": 1,
+      "num_comments": 2,
+      "created_utc": 1766911851.0,
+      "selftext": "I use a simple workspace setting to change the title bar color so I can easily tell two VS Code windows apart. However, every time I close and reopen VS Code in the same workspace, this setting gets removed from the `.code-workspace` file.\n\nI thought it might be Settings Sync, but disabling it didn’t help. \n\nHas anyone run into this or know why VS Code keeps erasing the setting?\n\n\\---\n\nHere is the specific setting, it works whenever I re-add it\n\n`\"workbench.colorCustomizations\": {`  \n`\"titleBar.activeBackground\": \"#553955\",`   \n`\"titleBar.activeForeground\": \"#FFFFFF\",`   \n`\"titleBar.inactiveBackground\": \"#55395599\",`   \n`\"titleBar.inactiveForeground\": \"#FFFFFF99\"`  \n`}`",
+      "author": "HugeFoundation2322",
+      "upvote_ratio": 1.0,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "Is it possible to make VS Code + GPT 5 Codex, with code line approval as in cursor?",
+      "url": "https://reddit.com/r/vscode/comments/1q16zga/is_it_possible_to_make_vs_code_gpt_5_codex_with/",
+      "subreddit": "vscode",
+      "score": 1,
+      "num_comments": 0,
+      "created_utc": 1767281951.0,
+      "selftext": "Maybe someone has already done this; I'm just tired of comparing commits every time I change code. I have the GPT 5 Codex extension installed, and it immediately writes the code and either approves everything or nothing. Are there any additional or better extensions that would allow me to approve line by line, like in Cursor, and make it clear right in the workspace what's happening?",
+      "author": "graveld_",
+      "upvote_ratio": 0.67,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "Chess in VSCode? AwaitChess!",
+      "url": "https://reddit.com/r/vscode/comments/1q14yn5/chess_in_vscode_awaitchess/",
+      "subreddit": "vscode",
+      "score": 0,
+      "num_comments": 7,
+      "created_utc": 1767276388.0,
+      "selftext": "Hey there!\n\nWhat do you guys do while waiting your agent to finish coding? Or your tests to finish? Instagram? **No, don't do it.**\n\nI introduce you... **AwaitChess**!\n\n[AwaitChess](https://preview.redd.it/7bpqpsj4vqag1.png?width=1920&amp;format=png&amp;auto=webp&amp;s=316208bc7c5af6666678f03e57125996644bb0bf)\n\n  \nWithout leaving VS Code, you can now play a quick chess match with AwaitChess. You sign in using your GitHub account easily and play with fellow developers! If no developers available, you can play with the chess bot too. \n\n  \nYou can view the extension by clicking [here](https://marketplace.visualstudio.com/items?itemName=MehmetAkifVARDAR.awaitchess-vscode).\n\n  \nI just released it so I'd appreciate if you can report the bugs you came across. Thank you so much.",
+      "author": "Additional_Day_5422",
+      "upvote_ratio": 0.41,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "One month with IgnoreLens - 500+ downloads and growing (and what I learned so far)",
+      "url": "https://reddit.com/r/vscode/comments/1q1z8r9/one_month_with_ignorelens_500_downloads_and/",
+      "subreddit": "vscode",
+      "score": 18,
+      "num_comments": 1,
+      "created_utc": 1767362213.0,
+      "selftext": "About a month ago I shared a new VS Code extension I created called IgnoreLens that shows how many files each ignore pattern matches in your workspace, flags redundant patterns and makes it easier to organise .ignore entries.\n\nIn that time it has been great to see people install it, try it out and share feedback.\n\nCurrent usage numbers:\n\n* Visual Studio Marketplace: 316 page views, 206 acquisitions, 86 direct installs\n* Open VSX registry: 340 downloads (VS Code forks and other IDEs)\n\nThe conversion rate from page views to installs has been encouraging, especially for a small utility extension.\n\nA few things I have learnt since the first post:\n\n* Developers really do care about keeping .ignore files tidy. Even small repos often have patterns that match nothing or that shadow others.\n* Explaining how match counts are calculated, and how to interpret them, took more effort than expected and is covered in the README.\n* Publishing to both marketplaces has been interesting. Open VSX gives reach into forks and alternative editors, while the official Marketplace provides more detailed data for VS Code itself.\n\nIf you tried IgnoreLens, I would love to hear how you are using it and any suggestions you may have. And if you have not yet tried it and wonder how efficient your .ignore files are, it might be worth a look.\n\nLinks:\n\n* Visual Studio Marketplace: [https://marketplace.visualstudio.com/items?itemName=ignore-lens.ignore-lens](https://marketplace.visualstudio.com/items?itemName=ignore-lens.ignore-lens)\n* Open VSX: [https://open-vsx.org/extension/ignore-lens/ignore-lens](https://open-vsx.org/extension/ignore-lens/ignore-lens)\n* Original post: [https://www.reddit.com/r/vscode/comments/1pafdhy/new\\_extension\\_ignorelens/](https://www.reddit.com/r/vscode/comments/1pafdhy/new_extension_ignorelens/)\n\nThanks again to everyone who has tried it and shared feedback!",
+      "author": "DeltaPrimeTime",
+      "upvote_ratio": 0.8,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "How to search for folders? Command+P search only files",
+      "url": "https://reddit.com/r/vscode/comments/1q1f4g3/how_to_search_for_folders_commandp_search_only/",
+      "subreddit": "vscode",
+      "score": 1,
+      "num_comments": 2,
+      "created_utc": 1767301643.0,
+      "selftext": "Hey everyone,\n\nIn VS Code, Cmd + P only lets me search files.\nI’m trying to quickly search folders by name too.\n\nIs this possible with a setting or an extension?\nHow do you all handle this?",
+      "author": "zdeneklapes",
+      "upvote_ratio": 1.0,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "CytoScnPy: Python Dead Code Detection",
+      "url": "https://reddit.com/r/Python/comments/1pxvo40/cytoscnpy_python_dead_code_detection/",
+      "subreddit": "Python",
+      "score": 0,
+      "num_comments": 2,
+      "created_utc": 1766939787.0,
+      "selftext": "# What My Project Does\n\n**CytoScnPy** is a fast, practical static analysis tool for Python that focuses on identifying **dead code**, **basic security risks**, and **simple code quality metrics**—without heavy configuration or long scan times.\n\nIt’s designed to work well even on large codebases and to be usable both locally and in CI environments.\n\n**Key features:**\n\n* **Dead Code Hunt:** Detects unused imports, methods, variables (with preview &amp; auto-fix)\n* **Security Scan:** Secret detection and basic taint tracking (e.g., `eval()`\\-style risks)\n* **Quality Check:** Cyclomatic complexity, Halstead metrics, maintainability scores\n* **Clone Spotter:** Finds duplicated or structurally similar code\n* **MCP Server &amp; VS Code Extension**\n* **Integrations:** JSON reports for CI pipelines and AI tooling hooks\n\n# Target Audience\n\nCytoScnPy is intended for:\n\n* **Developers and small teams** who want fast feedback without heavyweight tooling\n* **CI users** who want dead-code and basic security signals as part of automation\n* **Side projects, startups, and internal tools**, rather than enterprise-grade compliance scanning\n\nIt’s not meant to replace full SAST platforms, but to be a **lightweight, practical analyzer** you can run often.\n\n# Comparison with Existing Tools\n\nCompared to popular Python tools:\n\n* **vs. pylint / flake8:** CytoScnPy focuses more on *actual dead code* and structural analysis rather than style rules.\n* **vs. bandit:** Security checks are intentionally simpler and faster, aimed at early risk detection rather than exhaustive audits.\n* **vs. radon:** Includes similar complexity metrics, but combines them with dead-code detection and clone spotting in one pass.\n* **vs. large SAST tools:** Much faster, fewer false positives, and easier to integrate—but with a narrower scope by design.\n\n# Links\n\n* **Docs:** [https://djinn09.github.io/CytoScnPy/](https://djinn09.github.io/CytoScnPy/)\n* **GitHub:** [https://github.com/djinn09/CytoScnPy](https://github.com/djinn09/CytoScnPy)\n* **VS Code Extension:** [https://marketplace.visualstudio.com/items?itemName=djinn09.cytoscnpy](https://marketplace.visualstudio.com/items?itemName=djinn09.cytoscnpy)\n\n\n\nPlease give it a try and share your thoughts—features, bugs, or general feedback are all welcome.",
+      "author": "djinn_09",
+      "upvote_ratio": 0.3,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "Strutex: A Python library for structured, schema-driven extraction from PDFs, Excel, and images",
+      "url": "https://reddit.com/r/Python/comments/1pxtdd3/strutex_a_python_library_for_structured/",
+      "subreddit": "Python",
+      "score": 23,
+      "num_comments": 4,
+      "created_utc": 1766934119.0,
+      "selftext": "# What My Project Does\n\nStrutex goes beyond simple LLM wrappers by handling the **entire extraction pipeline**, including validation, verification, and self-correction for high-accuracy outputs.\n\nIt now includes:\n\n* **Plugin System v2:** Auto-registration via inheritance, lazy loading, and entry points\n* **Hooks:** Callbacks and decorators for pre/post-processing pipelines\n* **CLI tooling:** `strutex plugins list|info|refresh` commands\n* **Multi-provider LLM support:** Gemini, OpenAI, Anthropic, and custom endpoints\n* **Schema-driven extraction:** Define strict output models, get consistent JSON\n* **Verification &amp; self-correction loop** for improved reliability\n* **Security first:** Input sanitization and output validation\n* **Framework integrations:** LangChain, LlamaIndex, Haystack compatibility\n\n# Target Audience\n\nPython developers building:\n\n* ETL pipelines\n* Document-to-JSON pipelines (invoices, receipts, forms, tables)\n* Secure, type-safe data extraction workflows\n\nStrutex is perfect for anyone needing **structured, validated, and auditable outputs from messy documents**, with a modular, production-ready architecture.\n\n# Comparison\n\n**Vs. simple API wrappers:** Most tutorials just send raw file content to an LLM. Strutex adds schema validation, plugin support, verification, and security by default.\n\n**Vs. LangChain / LlamaIndex:** Those frameworks are large and general-purpose. Strutex is lightweight, purpose-built, and production-ready for document extraction, with easy integration into RAG pipelines.\n\n# Technical Highlights\n\n* **Plugin System:** Auto-registration, lazy loading, and pip entry-point discovery\n* **Hooks &amp; Callbacks:** Customize pre/post-processing without changing core code\n* **Fluent Schema Builder:** Compose complex extraction rules programmatically\n* **Verification Loop:** Built-in audit to self-correct outputs\n* **Multi-LLM Support:** Use OpenAI, Gemini, Anthropic, or custom endpoints\n\n# Source Code\n\nGitHub: [https://github.com/Aquilesorei/strutex](https://github.com/Aquilesorei/strutex)\n\nPyPI: `pip install strutex`",
+      "author": "Achille06_",
+      "upvote_ratio": 0.84,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "Compounding Engineering: Local-First DSPy Agent That Learns From Your Entire Codebase",
+      "url": "https://reddit.com/r/Python/comments/1py5m43/compounding_engineering_localfirst_dspy_agent/",
+      "subreddit": "Python",
+      "score": 11,
+      "num_comments": 4,
+      "created_utc": 1766963657.0,
+      "selftext": "Hi r/Python! I've been experimenting with DSPy beyond single-shot prompt optimization, and I built something I think the community will find interesting.\n\n## What My Project Does\n\n**Compounding Engineering** is a local-first DSPy agent that treats your Git repository as a persistent learning environment. Instead of ephemeral prompts, it runs iterative review → triage → plan → learn cycles that compound improvements over time.\n\n## How It Works\n\n- Index your entire codebase into a local vector store (Qdrant)\n- Each cycle: deep review of changes, triage issues by priority, plan fixes/features, execute via DSPy programs, store learnings\n- Next iteration uses what it learned last time\n- Eventually the agent meta prompts itself, improving its own DSPy signatures based on repo specific patterns\n\n## Why It's Different\n\n**Compounding Engineering vs traditional code review tools:**\n- Long horizon reasoning over repo scale tasks (not just single files)\n- Self improving loop: metrics track progress, failed plans become few shot examples\n- Runs entirely offline with no cloud dependencies\n- Built on DSPy signatures and optimizers for systematic improvement\n\n## Quick Start\n\n```bash\nuv tool install git+https://github.com/Strategic-Automation/dspy-compounding-engineering\ndspy-compounding-engineering review\n```\n\nFull docs and architecture in the GitHub README.\n\n## GitHub\n\nhttps://github.com/Strategic-Automation/dspy-compounding-engineering\n\nWould love feedback from anyone exploring agentic workflows, long context reasoning, or DSPy extensions. What problems does this solve for you? Happy to discuss in the comments or open issues.",
+      "author": "WarmAd6505",
+      "upvote_ratio": 0.79,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "I built a Python terminal tool with P2P sharing and GUI automation (v7.1)",
+      "url": "https://reddit.com/r/Python/comments/1pxwdfe/i_built_a_python_terminal_tool_with_p2p_sharing/",
+      "subreddit": "Python",
+      "score": 2,
+      "num_comments": 2,
+      "created_utc": 1766941459.0,
+      "selftext": "Hi r/Python!\n\nTwo weeks ago, I shared the first version of **ZAI Shell**, a CLI agent designed to fix its own errors. I received some great feedback, so I've spent the last few weeks rewriting the core architecture.\n\nI just released **v7.1**, which introduces a custom P2P protocol for terminal sharing, a hybrid GUI bridge, and local offline inference.\n\n**Source Code:** [https://github.com/TaklaXBR/zai-shell](https://github.com/TaklaXBR/zai-shell)\n\n# What My Project Does\n\nZAI Shell is a terminal assistant that uses Google Gemini (via `google-generativeai`) to convert natural language into system commands. Unlike standard AI wrappers, it focuses on execution reliability and multi-modal control:\n\n1. **Self-Healing Engine:** If a command fails (e.g., encoding error, wrong shell syntax), it captures the `stderr`, analyzes the error, switches strategies (e.g., from CMD to PowerShell), and retries automatically up to 5 times.\n2. **P2P Terminal Sharing:** I implemented a custom TCP protocol using Python's `socket` and `threading`. It allows you to host a session and let a friend connect (via ngrok) to send commands to your terminal. It acts like a \"Multiplayer Mode\" for your shell.\n3. **GUI Automation Bridge:** Using `pyautogui` and Gemini Vision, it can break out of the terminal to perform GUI tasks (e.g., \"Open Chrome and download Opera GX\"). It takes a screenshot, overlays a grid, and calculates coordinates for clicks.\n\n# Target Audience\n\n* **Sysadmins &amp; DevOps:** Who need a shell that can auto-correct syntax errors across different environments (WSL, PowerShell, Bash).\n* **Python Learners:** Interested in how to implement raw TCP sockets, thread management, and local LLM inference (Phi-2) in a real-world app.\n* **Remote Teams:** The P2P feature is designed for collaborative debugging sessions where screen sharing isn't enough.\n\n# Comparison\n\nMany people asked how this differs from **ShellGPT**, **Open Interpreter**, or **AutoGPT**. My focus is not just generating code, but **executing it reliably** and **sharing the session**.\n\nHere is a breakdown of the key differences:\n\n|**Feature**|**ZAI Shell v7.1**|**ShellGPT**|**Open Interpreter**|**GitHub Copilot CLI**|**AutoGPT**|\n|:-|:-|:-|:-|:-|:-|\n|**Self-Healing**|✅ **Auto-Retry (5 strategies)**|❌ Manual retry|❌ Manual retry|❌ Manual retry|⚠️ Infinite loops possible|\n|**Terminal Sharing**|✅ **P2P (TCP + Ngrok)**|❌ No sharing|❌ No sharing|⚠️ GitHub workflows|❌ No sharing|\n|**GUI Control**|✅ **Native (PyAutoGUI)**|❌ Terminal only|✅ Computer API|❌ Terminal only|⚠️ Via Browser|\n|**Offline Mode**|✅ **Phi-2 (Local GPU/CPU)**|❌ API only|✅ Local (Ollama)|❌ GitHub acct req.|❌ OpenAI API req.|\n|**Cost**|✅ **Free Tier / Local**|⚠️ API costs|⚠️ API costs|❌ Paid Subscription|⚠️ High API costs|\n|**Safety**|✅ **--safe / --show flags**|⚠️ Basic confirm|✅ Approval based|✅ Policy based|⚠️ Autonomous (Risky)|\n\n**Key Takeaways:**\n\n* **vs ShellGPT:** ShellGPT is great for quick snippets, but ZAI is designed for *execution loops*. ZAI tries to fix errors automatically, whereas ShellGPT requires you to copy/paste errors back.\n* **vs Open Interpreter:** Open Interpreter is a powerhouse, but ZAI introduces **P2P Sharing**. You can't natively \"multiplayer\" a terminal session in Open Interpreter easily.\n* **vs AutoGPT:** ZAI is safer. It keeps the human in the loop (unless `--force` is used) and focuses on system tasks rather than vague autonomous goals.\n\n# Technical Implementation Details (v7.1 Update)\n\nThe P2P logic was the hardest part. I had to manage a separate daemon thread for the socket listener to keep the main input loop non-blocking.\n\nHere is a snippet of how the P2P listener handles incoming commands in a non-blocking way:  \n\n\n    def _host_listen_loop(self):\n        \"\"\"Host loop: listen for connections \"\"\"\n        while self.running:\n            try:\n                if self.client_socket is None:\n                    try:\n                        client, addr = self.socket.accept()\n                        self.client_socket = client\n                        self.client_socket.settimeout(0.5)\n                        # ... handshake logic ...\n                    except socket.timeout:\n                        continue\n                else:\n                    # Handle existing connection\n                    # ...\n    \n\nI'd love to hear your feedback on the architecture!",
+      "author": "Exact_Section_556",
+      "upvote_ratio": 0.59,
+      "strategy": "reddit_json_api"
+    }
+  ],
+  "errors": [],
+  "diagnostics": {
+    "reddit_accessibility": {
+      "accessible": true,
+      "status_code": 200,
+      "headers": {
+        "Connection": "keep-alive",
+        "cache-control": "private, s-maxage=1, max-age=1, must-revalidate",
+        "content-encoding": "gzip",
+        "content-security-policy": "child-src 'self' blob: accounts.google.com;connect-src 'self' events.redditmedia.com o418887.ingest.sentry.io *.redd.it *.reddit.com www.redditstatic.com vimeo.com alb.reddit.com accounts.google.com/gsi/ www.google.com/recaptcha/ w3-reporting.reddit.com reddit-uploaded-emoji.s3-accelerate.amazonaws.com reddit-uploaded-media.s3-accelerate.amazonaws.com reddit-uploaded-video.s3-accelerate.amazonaws.com reddit-subreddit-uploaded-media.s3-accelerate.amazonaws.com wss://*.wss.redditmedia.com wss://gql-realtime.reddit.com *.giphy.com js.stripe.com support.reddithelp.com matrix.redditspace.com www.google.com/ccm/ styles.redditmedia.com a.thumbs.redditmedia.com b.thumbs.redditmedia.com;default-src 'self';font-src 'self' data:;form-action 'self';frame-ancestors 'self' *.reddit.com *.snooguts.net;frame-src 'self' www.reddit.com www.youtube.com www.youtube-nocookie.com player.vimeo.com *.redditmedia.com cdn.embedly.com redgifs.com www.redgifs.com embed.reddit.com accounts.google.com/gsi/ www.google.com/recaptcha/ recaptcha.google.com/recaptcha/ js.stripe.com hooks.stripe.com *.devvit.net td.doubleclick.net/ www.googletagmanager.com/ https://www.tiktok.com/ https://www.instagram.com/;img-src 'self' data: blob: https:;manifest-src 'self' www.redditstatic.com;media-src 'self' blob: data: *.redd.it www.redditstatic.com matrix.redditspace.com;object-src 'none';script-src 'self' 'strict-dynamic' 'report-sample' 'nonce-ISC4e6T7tX+XoK1q+9cwAw==';style-src 'self' 'unsafe-inline' www.redditstatic.com *.reddit.com accounts.google.com/gsi/style;style-src-attr 'unsafe-inline';worker-src 'self' blob:;report-to csp;report-uri https://w3-reporting-csp.reddit.com/reports",
+        "content-security-policy-report-only": "object-src 'none';script-src 'nonce-ISC4e6T7tX+XoK1q+9cwAw==' 'report-sample' 'unsafe-eval' 'strict-dynamic' https:;frame-ancestors 'self' *.reddit.com *.snooguts.net;base-uri 'self';report-to csp;report-uri https://w3-reporting-csp.reddit.com/reports",
+        "content-type": "text/html; charset=utf-8",
+        "x-is-wrs": "false",
+        "x-ratelimit-remaining": "499.0",
+        "x-ratelimit-reset": "485",
+        "x-ratelimit-used": "1",
+        "Accept-Ranges": "bytes",
+        "Date": "Sat, 03 Jan 2026 03:11:54 GMT",
+        "Via": "1.1 varnish",
+        "Vary": "Accept-Encoding,accept-language",
+        "Strict-Transport-Security": "max-age=31536000; includeSubdomains",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-XSS-Protection": "1; mode=block",
+        "Set-Cookie": "session_tracker=debbcpkrhkjrfmbfdr.0.1767409914521.Z0FBQUFBQnBXSWo2Nm5rVUcxTWk2X3ZpdEVKT3hiV2RtN2I4Y1QtZDB3T0JzTjlMc3ZIU3FyVThQVFN4bXNxZzJEd2NjSDJSUjFOTVVQVXBLZkxoOTQtMTNTM2IwMmVRLTNERlp5ZVEzNm9qeE8ydkI0WVhhZmZ3S3BFWmFIWnhHU1NFZW5RUlNhYkY; path=/; domain=.reddit.com; secure; SameSite=None; Secure",
+        "Server": "snooserv",
+        "Report-To": "{\"group\": \"w3-reporting-nel\", \"max_age\": 14400, \"include_subdomains\": true,  \"endpoints\": [{ \"url\": \"https://w3-reporting-nel.reddit.com/reports\" }]}, {\"group\": \"w3-reporting\", \"max_age\": 14400, \"include_subdomains\": true, \"endpoints\": [{ \"url\": \"https://w3-reporting.reddit.com/reports\" }]}, {\"group\": \"w3-reporting-csp\", \"max_age\": 14400, \"include_subdomains\": true, \"endpoints\": [{ \"url\": \"https://w3-reporting-csp.reddit.com/reports\" }]}",
+        "NEL": "{\"report_to\": \"w3-reporting-nel\", \"max_age\": 14400, \"include_subdomains\": false, \"success_fraction\": 1.0, \"failure_fraction\": 1.0}",
+        "transfer-encoding": "chunked"
+      },
+      "content_length": 441258
+    }
+  }
+}

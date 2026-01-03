@@ -1,0 +1,127 @@
+{
+  "tool": "Kilo Code",
+  "description": "Kilo Code is a free, open-source AI coding assistant built as a VS Code and JetBrains extension. It integrates AI-driven code generation, debugging, documentation, and task automation directly into the editor. It acts like a pair programming partner next to your code, supports rich developer workflows, and is free to use. Users pay only for AI model usage, not the tool itself.",
+  "website": ["https://kilo.ai", "https://dev.to", "https://blog.kilo.ai"],
+  "modes": {
+    "Architect": "Plan and break down features before coding. Use for planning, workflow decomposition, multi-file projects, and team coordination.",
+    "Code": "Generate or edit code based on instructions. Use for writing new features, refactoring, implementing changes, or adapting code to standards.",
+    "Ask": "Query the AI about code semantics, architecture, or project-specific questions. Useful for clarifying design decisions or code logic.",
+    "Debug": "Diagnose and fix bugs systematically. Can also suggest unit tests, patches, or error handling improvements.",
+    "Orchestrator": "Decompose complex workflows into subtasks and delegate them to specialized agents. Ideal for multi-step tasks, automated research, or content filtering.",
+    "Custom": "User-defined personas for specific needs like security auditing, performance optimization, code review conventions, or domain-specific logic."
+  },
+  "models": [
+    "Claude Sonnet",
+    "GPT-4.1",
+    "Gemini 2.5 Pro",
+    "GPT-5.x (GPT-5.1, GPT-5.1-Codex, GPT-5.2, GPT-5.2 Pro, GPT-5.2 Chat)",
+    "MiniMax M2 (open-source, free, interleaved thinking, tool calling)",
+    "Codex variants (Python, JavaScript, multi-language)"
+  ],
+  "additional_sources": [
+    "https://kilo.ai",
+    "https://blog.kilo.ai",
+    "https://dev.to",
+    "https://github.com/kilocode",
+    "https://r.kilocode.reddit.com",
+    "Documentation and tutorials linked from kilo.ai/docs",
+    "Kilo CLI: npm install kilocode"
+  ],
+  "core_features": [
+    "File System Access: Read, write, edit project files",
+    "Code Search: Search codebase or documentation",
+    "Terminal & Commands: Execute shell commands",
+    "Web Control: Fetch online information from VS Code",
+    "Context Integration (MCP): Use external documentation sources, auto-compress long context",
+    "Skills & Automation: YAML-based plugins for conventions or repetitive workflows",
+    "CLI: Start tasks, switch modes/models, view history, manage checkpoints",
+    "Library of Tools: Diff/Patch, code refactoring tools, structured code edits"
+  ],
+  "model_use_guidelines": "For multi-step reasoning, Reddit content analysis, or filtering posts/comments, use GPT-5.2 or Claude Sonnet in Orchestrator Mode. Base GPT models can be used for scoring or context understanding. Combine Codex variants for code execution tasks. MiniMax M2 can be used for free, low-cost multi-step tasks.",
+  "community": [
+    "Reddit: r/kilocode",
+    "Discord: Kilo Code community server",
+    "Docs: https://kilo.ai/docs",
+    "Blog: https://blog.kilo.ai",
+    "Dev.to posts: https://dev.to/t/kilocode"
+  ],
+  "keywords": [
+    "Kilo Code",
+    "AI code assistant",
+    "AI coding tool",
+    "VS Code AI",
+    "JetBrains AI",
+    "AI pair programming",
+    "AI coding workflow",
+    "AI code generation",
+    "AI debugging",
+    "coding productivity",
+    "Kilo CLI",
+    "Orchestrator Mode",
+    "Architect Mode",
+    "Code Mode",
+    "Debug Mode",
+    "Ask Mode",
+    "Custom Mode",
+    "skills automation",
+    "Model Context Protocol"
+  ],
+  "context_phrases": [
+    "Kilo Code runs next to your code like a pair programming partner",
+    "Supports AI-driven code generation, debugging, and documentation",
+    "Automates repetitive coding tasks",
+    "Integrates with VS Code or JetBrains editors",
+    "Use AI models like GPT-5.2 or Claude for complex workflows",
+    "Orchestrator Mode delegates subtasks to specialized agents",
+    "Skills enable YAML-based automation",
+    "CLI and library tools extend workflow capabilities",
+    "Kilo Code is free and open-source; only AI provider usage is paid"
+  ],
+  "reddit_scoring_rules": {
+    "high_value": [
+      "Questions about AI coding assistants or extensions",
+      "Discussions about AI in VS Code or JetBrains",
+      "Tutorials on AI-driven coding workflows",
+      "Comparisons of AI coding tools",
+      "Users asking for help with AI-assisted programming"
+    ],
+    "low_value": [
+      "General AI discussion unrelated to coding",
+      "Off-topic threads about AI in other industries",
+      "Memes or jokes not related to developer workflows"
+    ],
+    "direct_url_required": "Only /r/.../comments/... URLs. Skip /search?q= URLs.",
+    "score_thresholds": {
+      "high": 70,
+      "medium": 40,
+      "low": 0
+    }
+  },
+  "examples_of_use": [
+    {
+      "query": "best AI coding tools",
+      "expected_post_type": "question or discussion",
+      "expected_content": "Mentions AI coding assistants, VS Code AI extensions, Kilo Code, or workflow optimization."
+    },
+    {
+      "query": "AI code debugging VS Code",
+      "expected_post_type": "tutorial or question",
+      "expected_content": "Mentions AI-assisted debugging, Kilo Code, or code automation."
+    },
+    {
+      "query": "Kilo Code workflow tips",
+      "expected_post_type": "discussion",
+      "expected_content": "Mentions Kilo Code modes, Orchestrator tasks, or skills automation."
+    }
+  ],
+  "notes_for_assistant": [
+    "Use this knowledge base to evaluate Reddit posts and comments for relevance.",
+    "Score relevance based on keywords, context phrases, and high-value criteria.",
+    "Only return direct links to posts/comments that are actionable for commenting about Kilo Code.",
+    "Filter out low-value posts and irrelevant discussions.",
+    "Include post title, content (truncated if needed), subreddit, post type, time posted, relevance score, and URL.",
+    "Prioritize posts where the discussion is directly about AI coding assistance, Kilo Code, or developer workflows.",
+    "Use additional sources like kilo.ai, kiloblog, dev.to, and documentation to enrich context if needed.",
+    "Remember user wants actionable links to comment, not just subreddit info."
+  ]
+}

@@ -1,0 +1,23 @@
+================================================================================
+REDDIT MONITOR EXECUTION SUMMARY
+================================================================================
+
+Execution Date: 2026-01-03 02:12:49
+Total Execution Time: 54.5s
+
+STAGE EXECUTION TIMES:
+  Reddit Scraping: 54.4s
+  Relevance Analysis: 0.0s
+
+STATISTICS:
+  Total Posts Scraped: 66
+  Opportunities Identified: 0
+  Average Relevance Score: 20.5
+
+TOP SUBREDDITS:
+  r/Python: 25 posts
+  r/vscode: 17 posts
+  r/programming: 14 posts
+  r/unknown: 10 posts
+
+TOP OPPORTUNITIES:

@@ -1,0 +1,63 @@
+[02:12:49] [INFO] 
+[1m================================================================================[0m
+[02:12:49] [INFO] [1mREDDIT MONITOR LAUNCHER[0m
+[02:12:49] [INFO] [1m================================================================================[0m
+[02:12:49] [INFO] Checking dependencies...
+[02:12:49] [INFO] ✓ requests
+[02:12:49] [INFO] ✓ json
+[02:12:49] [INFO] ✓ datetime
+[02:12:49] [SUCCESS] All dependencies satisfied
+[02:12:49] [INFO] 
+================================================================================
+[02:12:49] [INFO] STAGE 1: Reddit Scraping
+[02:12:49] [INFO] ================================================================================
+[02:12:49] [INFO] Running Reddit scraper with diagnostic mode...
+[02:12:49] [INFO] Query 1/5: AI coding assistant
+[02:13:00] [SUCCESS] Found 20 posts for query: AI coding assistant
+[02:13:00] [INFO] Query 2/5: VS Code AI extensions
+[02:13:13] [SUCCESS] Found 14 posts for query: VS Code AI extensions
+[02:13:13] [INFO] Query 3/5: JetBrains AI assistant
+[02:13:22] [SUCCESS] Found 5 posts for query: JetBrains AI assistant
+[02:13:22] [INFO] Query 4/5: best AI coding tools
+[02:13:32] [SUCCESS] Found 15 posts for query: best AI coding tools
+[02:13:32] [INFO] Query 5/5: AI pair programming
+[02:13:43] [SUCCESS] Found 12 posts for query: AI pair programming
+[02:13:43] [SUCCESS] ✓ Stage 1 complete: 66 posts scraped in 54.4s
+[02:13:43] [INFO] 
+================================================================================
+[02:13:43] [INFO] STAGE 2: Relevance Analysis
+[02:13:43] [INFO] ================================================================================
+[02:13:43] [INFO] Loading scraped data from data/scraped_posts_20260103_021343.json
+[02:13:43] [INFO] Analyzing 66 posts...
+[02:13:43] [INFO] Progress: 7.6% (5/66)
+[02:13:43] [INFO] Progress: 15.2% (10/66)
+[02:13:43] [INFO] Progress: 22.7% (15/66)
+[02:13:43] [INFO] Progress: 30.3% (20/66)
+[02:13:43] [INFO] Progress: 37.9% (25/66)
+[02:13:43] [INFO] Progress: 45.5% (30/66)
+[02:13:43] [INFO] Progress: 53.0% (35/66)
+[02:13:43] [INFO] Progress: 60.6% (40/66)
+[02:13:43] [INFO] Progress: 68.2% (45/66)
+[02:13:43] [INFO] Progress: 75.8% (50/66)
+[02:13:43] [INFO] Progress: 83.3% (55/66)
+[02:13:43] [INFO] Progress: 90.9% (60/66)
+[02:13:43] [INFO] Progress: 98.5% (65/66)
+[02:13:43] [SUCCESS] ✓ Stage 2 complete: 0 opportunities identified in 0.0s
+[02:13:43] [INFO] 
+================================================================================
+[02:13:43] [INFO] STAGE 3: Results Display
+[02:13:43] [INFO] ================================================================================
+[02:13:43] [INFO] Loading opportunities from results/opportunities_20260103_021343.json
+[02:13:43] [SUCCESS] Summary report saved to results/summary_20260103_021343.txt
+[02:13:43] [SUCCESS] ✓ Stage 3 complete: Results displayed in 0.0s
+[02:13:43] [INFO] 
+[1m================================================================================[0m
+[02:13:43] [INFO] [1mWORKFLOW COMPLETE[0m
+[02:13:43] [INFO] [1m================================================================================[0m
+[02:13:43] [INFO] Total execution time: 54.5s
+[02:13:43] [INFO] Posts scraped: 66
+[02:13:43] [INFO] Opportunities identified: 0
+[02:13:43] [INFO] Average relevance score: 20.5
+[02:13:43] [INFO] 
+Results saved to: results/
+[02:13:44] [INFO] Log file: logs/reddit_monitor_20260103_021249.log

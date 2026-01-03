@@ -1,0 +1,20 @@
+{
+  "product": "Kilo Code",
+  "description": "Kilo Code is an AI-powered coding assistant that helps developers organize, refactor, and optimize their code efficiently.",
+  "problems_it_solves": [
+    "Code organization",
+    "Project structure",
+    "Code refactoring",
+    "Finding bugs faster",
+    "Understanding complex codebases",
+    "Managing multiple projects"
+  ],
+  "keywords": [
+    "Kilo Code",
+    "AI coding assistant",
+    "code optimization",
+    "refactoring",
+    "project management",
+    "developer tools"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "strategies_attempted": [
+    "reddit_json_api",
+    "reddit_json_api",
+    "reddit_json_api",
+    "reddit_json_api",
+    "reddit_json_api",
+    "reddit_rss"
+  ],
+  "strategies_successful": [
+    "reddit_json_api",
+    "reddit_json_api",
+    "reddit_json_api",
+    "reddit_json_api",
+    "reddit_json_api",
+    "reddit_rss"
+  ],
+  "strategies_failed": [],
+  "posts_found": [
+    {
+      "title": "Why C Isn't Dead in 2025: How the C23 Standard and Legacy Keep It Alive",
+      "url": "https://reddit.com/r/programming/comments/1q03ug0/why_c_isnt_dead_in_2025_how_the_c23_standard_and/",
+      "subreddit": "programming",
+      "score": 0,
+      "num_comments": 30,
+      "created_utc": 1767155467.0,
+      "selftext": "",
+      "author": "waozen",
+      "upvote_ratio": 0.38,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "why wont live server work?",
+      "url": "https://reddit.com/r/vscode/comments/1pz0szu/why_wont_live_server_work/",
+      "subreddit": "vscode",
+      "score": 1,
+      "num_comments": 5,
+      "created_utc": 1767048603.0,
+      "selftext": "https://preview.redd.it/w4rwisen28ag1.png?width=1920&amp;format=png&amp;auto=webp&amp;s=abb54c861ef18e09ec1c9d18333da1eb05730dcb\n\nhttps://preview.redd.it/9rwi0ren28ag1.png?width=1920&amp;format=png&amp;auto=webp&amp;s=38dc8af531edc01608e08a611c67cd41a4d1223e\n\n",
+      "author": "Valuable_Luck_8713",
+      "upvote_ratio": 0.6,
+      "strategy": "reddit_json_api"
+    },
+    {
+      "title": "AI Programming",
+      "url": "https://www.reddit.com/r/aiprogramming/",
+      "content": "&lt;div&gt; &lt;a href=&quot;https://www.reddit.com/r/aiprogramming/&quot;&gt;[link]&lt;/a&gt; &lt;/div&gt;",
+      "strategy": "reddit_rss"
+    },
+    {
+      "title": "Ai Hackerspace",
+      "url": "https://www.reddit.com/r/aipromptprogramming/",
+      "content": "&lt;div&gt; This group focuses on using AI tools like ChatGPT, OpenAI API, and other automated code generators for Ai programming &amp;amp; prompt engineering. It's for anyone interested in learning, sharing, and discussing how AI can be leveraged to optimize businesses or develop innovative applications. Join us for a supportive community of diverse backgrounds and skill levels!. Created by @rUv &lt;/div&gt; &lt;div&gt; &lt;a href=&quot;https://www.reddit.com/r/aipromptprogramming/&quot;&gt;[li",
+      "strategy": "reddit_rss"
+    },
+    {
+      "title": "M-x emacs-reddit",
+      "url": "https://www.reddit.com/r/emacs/",
+      "content": "&lt;img src=&quot;https://f.thumbs.redditmedia.com/1CBmBnoqVxNCXdVS.png&quot; /&gt; &lt;div&gt; The extensible, customizable, self-documenting real-time display editor. &lt;/div&gt; &lt;div&gt; &lt;a href=&quot;https://www.reddit.com/r/emacs/&quot;&gt;[link]&lt;/a&gt; &lt;/div&gt;",
+      "strategy": "reddit_rss"
+    },
+    {
+      "title": "AI's next act: World models that move beyond language",
+      "url": "https://www.reddit.com/r/singularity/comments/1py6e67/ais_next_act_world_models_that_move_beyond/",
+      "content": "&lt;table&gt; &lt;tr&gt;&lt;td&gt; &lt;a href=&quot;https://www.reddit.com/r/singularity/comments/1py6e67/ais_next_act_world_models_that_move_beyond/&quot;&gt; &lt;img src=&quot;https://external-preview.redd.it/kk1FvEWl6aMOurJz6fSsgQauKuD6MWwaLz260JkwK8M.jpeg?width=640&amp;amp;crop=smart&amp;amp;auto=webp&amp;amp;s=c9b312bc19252d7abccca3a540e02b13fb39d8fc&quot; alt=&quot;AI's next act: World models that move beyond language&quot; title=&quot;AI's next act: World models that move beyond language&",
+      "strategy": "reddit_rss"
+    },
+    {
+      "title": "MEGATHREAD: Happy 2026 Event, Jan 2-5",
+      "url": "https://www.reddit.com/r/MergeDragons/comments/1q27a8z/megathread_happy_2026_event_jan_25/",
+      "content": "&lt;!-- SC_OFF --&gt;&lt;div class=&quot;md&quot;&gt;&lt;p&gt;&lt;em&gt;With thanks to all who have contributed to this guide&lt;a href=&quot;https://imgur.com/a/Wu3tGay&quot;&gt;!&lt;/a&gt;&lt;/em&gt;&lt;/p&gt; &lt;p&gt;This event will run from Friday, January 2 until 19:00 GMT on Monday, January 5; to participate you will need version 12.14.2 or later, at least 100 dragon power, and a high quality, stable internet connection.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Please keep event-specific question",
+      "strategy": "reddit_rss"
+    },
+    {
+      "title": "MRCOOL/Midea Hyper Heat Central Ducted System: Any one ever used engineering-mode to change compressor or fan settings?",
+      "url": "https://www.reddit.com/r/heatpumps/comments/1pwpmx5/mrcoolmidea_hyper_heat_central_ducted_system_any/",
+      "content": "&lt;!-- SC_OFF --&gt;&lt;div class=&quot;md&quot;&gt;&lt;p&gt;I have a 36K MRCOOL Hyper Heat Gen. 2 Central Ducted system (ODU: &lt;strong&gt;CENTRAL-36-HP-C-230B00-O&lt;/strong&gt; (36k / 3-ton); IDU: M&lt;strong&gt;VP-36-HP-MUAH-230A00-O&lt;/strong&gt;) paired with the fully communicating OEM &amp;quot;wired controller&amp;quot; thermostat (model 16117100003415). The NEEP sheet says my exact system should be capable of modulating down to (i.e., a &amp;quot;turndown&amp;quot;) 11K BTU, or just ",
+      "strategy": "reddit_rss"
+    },
+    {
+      "title": "31M Autistic + ADHD adult with PhD, contemplating full-time work roles despite failed academic and professional stints all my life",
+      "url": "https://www.reddit.com/r/findapath/comments/1pxfccn/31m_autistic_adhd_adult_with_phd_contemplating/",
+      "content": "&lt;!-- SC_OFF --&gt;&lt;div class=&quot;md&quot;&gt;&lt;p&gt;I (31M) am someone who graduated with a PhD in Experimental Psychology back in August. Some might recognize the topic of conversation, but I&amp;#39;m approaching it this time just laying out what I consider the important details without loading it like in my previous writings. If this isn&amp;#39;t well-received again so be it but I approached this differently this time.&lt;/p&gt; &lt;p&gt;Now, my degree means I can&amp;#39;t get lic",
+      "strategy": "reddit_rss"
+    },
+    {
+      "title": "CompTIA Exam Help | CompTIA Security + - CompTIA A+ - ARRT - TEAS exam - Teas 7 Exam Help Reddit | CompTIA Network+ Data+ Project+ Cloud+ ITF+ CysSA+ Certification Exam Helper | How to Cheat on Pearson onvue Exam Reddit | HESI A2 exam Helper | ATI Exam Helper for Proctored Test Help Hiraedu Reddit!!",
+      "url": "https://www.reddit.com/r/Studentcorner/comments/1pxp9hy/comptia_exam_help_comptia_security_comptia_a_arrt/",
+      "content": "&lt;!-- SC_OFF --&gt;&lt;div class=&quot;md&quot;&gt;&lt;p&gt;&lt;a href=&quot;https://reddit.com/link/1pxp9hy/video/itpq5omrkx9g1/player&quot;&gt;https://reddit.com/link/1pxp9hy/video/itpq5omrkx9g1/player&lt;/a&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;If you&amp;#39;re Struggling with your online exams, class, assignment/homework or any other task, Contact Us for Help:&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Website: hiraedu. com&lt;/strong&gt;&lt;/p&gt; &lt;p&gt;&lt;strong&gt;WhatsApp: +12",
+      "strategy": "reddit_rss"
+    },
+    {
+      "title": "Those who build trading analysis tools - what indicators/strategies do you prioritize for crypto futures?",
+      "url": "https://www.reddit.com/r/algotrading/comments/1pzyo9g/those_who_build_trading_analysis_tools_what/",
+      "content": "&lt;!-- SC_OFF --&gt;&lt;div class=&quot;md&quot;&gt;&lt;p&gt;Hey everyone,&lt;/p&gt; &lt;p&gt;I&amp;#39;ve been working on a crypto futures analysis tool (built with AI pair programming - Claude specifically, since I&amp;#39;m not a developer by trade).&lt;/p&gt; &lt;p&gt;Currently using these 7 strategies: - MACD (crossovers + histogram momentum) - RSI (oversold/overbought + divergence) - Stochastic RSI (faster signals) - Bollinger Bands (squeeze + breakout) - EMA Cross (9/21, 50/200) - Volume",
+      "strategy": "reddit_rss"
+    },
+    {
+      "title": "&quot;It's a bubble&quot; - No, you just don't understand what we found",
+      "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1q2c6wn/its_a_bubble_no_you_just_dont_understand_what_we/",
+      "content": "&lt;!-- SC_OFF --&gt;&lt;div class=&quot;md&quot;&gt;&lt;p&gt;Yeah, I&amp;#39;ve heard it all. &amp;quot;Dot-com 2.0.&amp;quot; &amp;quot;Tulip mania.&amp;quot; &amp;quot;Wait for the crash.&amp;quot; You&amp;#39;ve got your opinion locked in, you&amp;#39;re feeling smart about being the skeptic in the room. Cool.&lt;/p&gt; &lt;p&gt;But you&amp;#39;re missing something so fundamental it&amp;#39;s almost painful to watch.&lt;/p&gt; &lt;p&gt;## We discovered that infinite complexity emerges from f",
+      "strategy": "reddit_rss"
+    }
+  ],
+  "errors": [],
+  "diagnostics": {
+    "reddit_accessibility": {
+      "accessible": true,
+      "status_code": 200,
+      "headers": {
+        "Connection": "keep-alive",
+        "cache-control": "private, s-maxage=1, max-age=1, must-revalidate",
+        "content-encoding": "gzip",
+        "content-security-policy": "child-src 'self' blob: accounts.google.com;connect-src 'self' events.redditmedia.com o418887.ingest.sentry.io *.redd.it *.reddit.com www.redditstatic.com vimeo.com alb.reddit.com accounts.google.com/gsi/ www.google.com/recaptcha/ w3-reporting.reddit.com reddit-uploaded-emoji.s3-accelerate.amazonaws.com reddit-uploaded-media.s3-accelerate.amazonaws.com reddit-uploaded-video.s3-accelerate.amazonaws.com reddit-subreddit-uploaded-media.s3-accelerate.amazonaws.com wss://*.wss.redditmedia.com wss://gql-realtime.reddit.com *.giphy.com js.stripe.com support.reddithelp.com matrix.redditspace.com www.google.com/ccm/ styles.redditmedia.com a.thumbs.redditmedia.com b.thumbs.redditmedia.com;default-src 'self';font-src 'self' data:;form-action 'self';frame-ancestors 'self' *.reddit.com *.snooguts.net;frame-src 'self' www.reddit.com www.youtube.com www.youtube-nocookie.com player.vimeo.com *.redditmedia.com cdn.embedly.com redgifs.com www.redgifs.com embed.reddit.com accounts.google.com/gsi/ www.google.com/recaptcha/ recaptcha.google.com/recaptcha/ js.stripe.com hooks.stripe.com *.devvit.net td.doubleclick.net/ www.googletagmanager.com/ https://www.tiktok.com/ https://www.instagram.com/;img-src 'self' data: blob: https:;manifest-src 'self' www.redditstatic.com;media-src 'self' blob: data: *.redd.it www.redditstatic.com matrix.redditspace.com;object-src 'none';script-src 'self' 'strict-dynamic' 'report-sample' 'nonce-U0mIuuXzLnfntoVfn4L30A==';style-src 'self' 'unsafe-inline' www.redditstatic.com *.reddit.com accounts.google.com/gsi/style;style-src-attr 'unsafe-inline';worker-src 'self' blob:;report-to csp;report-uri https://w3-reporting-csp.reddit.com/reports",
+        "content-security-policy-report-only": "object-src 'none';script-src 'nonce-U0mIuuXzLnfntoVfn4L30A==' 'report-sample' 'unsafe-eval' 'strict-dynamic' https:;frame-ancestors 'self' *.reddit.com *.snooguts.net;base-uri 'self';report-to csp;report-uri https://w3-reporting-csp.reddit.com/reports",
+        "content-type": "text/html; charset=utf-8",
+        "x-is-wrs": "false",
+        "x-ratelimit-remaining": "496.0",
+        "x-ratelimit-reset": "454",
+        "x-ratelimit-used": "4",
+        "Accept-Ranges": "bytes",
+        "Date": "Sat, 03 Jan 2026 03:12:25 GMT",
+        "Via": "1.1 varnish",
+        "Vary": "Accept-Encoding,accept-language",
+        "Strict-Transport-Security": "max-age=31536000; includeSubdomains",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-XSS-Protection": "1; mode=block",
+        "Set-Cookie": "session_tracker=debbcpkrhkjrfmbfdr.0.1767409945300.Z0FBQUFBQnBXSWtaem9veEx3eTFCY3hVQTR5bl9OYzhkSTlWYWFwanFPMzFkd2M4WEJiekJ2TWtWbXUtQmF1Y3FOazJqSGhtYlA3R3lNblRfVFdYVjBoZTJiS0pVZ0YyMTJBWm9DOU9FaHN4TkpGa3V2MTVUVFlRMEdJV3hYcjVvS0FnTkxSZDRRQzA; path=/; domain=.reddit.com; secure; SameSite=None; Secure",
+        "Server": "snooserv",
+        "Report-To": "{\"group\": \"w3-reporting-nel\", \"max_age\": 14400, \"include_subdomains\": true,  \"endpoints\": [{ \"url\": \"https://w3-reporting-nel.reddit.com/reports\" }]}, {\"group\": \"w3-reporting\", \"max_age\": 14400, \"include_subdomains\": true, \"endpoints\": [{ \"url\": \"https://w3-reporting.reddit.com/reports\" }]}, {\"group\": \"w3-reporting-csp\", \"max_age\": 14400, \"include_subdomains\": true, \"endpoints\": [{ \"url\": \"https://w3-reporting-csp.reddit.com/reports\" }]}",
+        "NEL": "{\"report_to\": \"w3-reporting-nel\", \"max_age\": 14400, \"include_subdomains\": false, \"success_fraction\": 1.0, \"failure_fraction\": 1.0}",
+        "transfer-encoding": "chunked"
+      },
+      "content_length": 440652
+    }
+  }
+}
